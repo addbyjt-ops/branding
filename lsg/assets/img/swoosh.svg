@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 240" preserveAspectRatio="none">
+<g fill="none" stroke-linecap="butt">
+<path d="M-60 170C320 70 760 40 1660 120" stroke="#FDCD00" stroke-width="78"/>
+<path d="M-60 215C420 120 900 140 1660 52" stroke="#FF8E01" stroke-width="40"/>
+<path d="M-60 96C480 206 1080 176 1660 196" stroke="#E13341" stroke-width="34"/>
+<path d="M-60 250C300 160 1040 222 1660 150" stroke="#57B82D" stroke-width="44"/>
+<path d="M-60 132C620 236 1220 70 1660 84" stroke="#155CC6" stroke-width="22"/>
+<path d="M-60 200C520 150 1000 250 1660 236" stroke="#BCD300" stroke-width="26"/>
+</g>
+</svg>
