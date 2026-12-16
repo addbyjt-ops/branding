@@ -1,0 +1,1382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>KAIROX — Brand Guidelines 2026</title>
+<meta name="description" content="KAIROX brand identity guidelines: logo, colour, typography, graphic system, motion and applications.">
+<meta name="theme-color" content="#0B0C0F">
+<link rel="icon" href="assets/logo/kairox-mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Archivo-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/Archivo-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css?v=8">
+<link rel="stylesheet" href="css/style.css?v=8">
+<link rel="stylesheet" href="css/pages.css?v=8">
+<script>document.documentElement.classList.add('js')</script>
+<script type="importmap">{"imports":{"three":"./js/vendor/three.module.js"}}</script>
+</head>
+<body>
+
+<!-- ======= logo sprite ======= -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="g-mark"><path d="M0 0H22V100H0Z"/><path d="M28 0H60L100 50L60 100H28L68 50Z"/></g>
+    <g id="g-word"><path d="M0 0H22V100H0Z"/><path d="M28 50L66 0H94L56 50L94 100H66Z"/><path d="M106 100L144 0H172L210 100H182L158 36L134 100Z"/><path d="M224 0H246V100H224Z"/><path fill-rule="evenodd" d="M260 0H330A34 34 0 0 1 340 66.5L364 100H334L312 68H282V100H260ZM282 22H330A12 12 0 0 1 330 46H282Z"/><path fill-rule="evenodd" d="M428 0H448A50 50 0 0 1 448 100H428A50 50 0 0 1 428 0ZM428 22A28 28 0 0 0 428 78H448A28 28 0 0 0 448 22Z"/><path d="M512 0H540L566 36L592 0H620L580 50L620 100H592L566 64L540 100H512L552 50Z"/></g>
+  </defs>
+  <symbol id="mk" viewBox="0 0 122 100"><g transform="matrix(1 0 -0.2126 1 21.26 0)" style="fill:var(--mk,currentColor)"><use href="#g-mark"/></g></symbol>
+  <symbol id="wm" viewBox="0 0 642 100"><g transform="matrix(1 0 -0.2126 1 21.26 0)"><use href="#g-word"/></g></symbol>
+  <symbol id="lk" viewBox="0 0 782 100"><g transform="matrix(1 0 -0.2126 1 21.26 0)"><g style="fill:var(--mk,currentColor)"><use href="#g-mark"/></g><g transform="translate(140 0)"><use href="#g-word"/></g></g></symbol>
+  <symbol id="st" viewBox="0 0 642 290"><g transform="matrix(1 0 -0.2126 1 61.6 0)"><g style="fill:var(--mk,currentColor)" transform="translate(260 0) scale(1.2)"><use href="#g-mark"/></g><g transform="translate(0 190)"><use href="#g-word"/></g></g></symbol>
+</svg>
+
+<!-- ======= rotate notice ======= -->
+<div class="rotate" role="dialog" aria-label="Rotate your device">
+  <svg viewBox="0 0 782 100"><use href="#lk"/></svg>
+  <div class="ph"></div>
+  <h2 class="x">Rotate your phone</h2>
+  <p>This brand book is designed<br>as a landscape presentation.<br>Turn your device sideways to begin.</p>
+</div>
+
+<!-- ======= loader ======= -->
+<div class="loader" id="loader">
+  <svg viewBox="0 0 122 100"><use href="#mk"/></svg>
+  <div class="ln"><i></i></div>
+  <div class="mono">Brand Guidelines — Loading the moment</div>
+</div>
+
+<!-- ======= HUD ======= -->
+<div class="hud" aria-hidden="true">
+  <div class="bar"></div>
+  <div class="sec">00 — Cover</div>
+  <div class="pn"><b>01</b> / 83</div>
+  <div class="idx"></div>
+</div>
+
+<main class="deck" id="deck">
+
+<!-- 01 WELCOME ========================================== -->
+<section class="pg p-welcome grain" data-sec="Welcome">
+  <div class="wl-bg full" aria-hidden="true"><div class="wl-marq x"><span>Kairox</span><span>Kairox</span><span>Kairox</span><span>Kairox</span></div></div>
+  <div class="wl-streak" aria-hidden="true"></div>
+  <div class="in">
+    <div class="abs wl-hi mono"><span class="wl-type">Hello — thank you for being here.</span><i class="wl-caret"></i></div>
+    <h1 class="abs wl-t x" aria-label="Welcome"><span class="wl-g g2" aria-hidden="true">Welcome</span><span class="wl-g" aria-hidden="true">Welcome</span><span class="wl-w">Welcome</span></h1>
+    <div class="abs wl-sub xr">to the identity of a brand that<span class="wl-rot"><span class="wl-rot-in"><b>moves.</b><b>competes.</b><b>plays hard.</b><b>wins.</b><b>owns the moment.</b><b>moves.</b></span></span></div>
+    <div class="abs wl-3d" aria-hidden="true"></div>
+    <div class="abs wl-meta mono">
+      <span>KAIROX — Sports e-commerce<br>&amp; retail brand identity</span>
+      <span>Eighty-three frames · Ten chapters<br>From logo to launch</span>
+      <span>Scroll, swipe or press ↓<br>to begin the tour <i class="cv-arrow">↓</i></span>
+    </div>
+  </div>
+</section>
+
+<!-- 02 COVER ============================================ -->
+<section class="pg p-cover grain" data-sec="Cover">
+  <canvas id="hero3d" class="full"></canvas>
+  <div class="in">
+    <div class="abs cv-top"><span class="tag v">Brand Guidelines</span><span class="tag">Edition 01 — 2026</span></div>
+    <h1 class="abs cv-title x split" data-r>Own the<br><span class="vo">Moment.</span></h1>
+    <svg class="abs cv-word logo" viewBox="0 0 642 100" data-r="up"><use href="#wm"/></svg>
+    <div class="abs cv-meta mono" data-r="fade">
+      <span>Sports e-commerce<br>&amp; retail identity</span>
+      <span>Logo · Colour · Type<br>Graphics · Motion · Applications</span>
+      <span>Scroll to explore<br><i class="cv-arrow">↓</i></span>
+    </div>
+  </div>
+</section>
+
+<!-- 03 IDENTITY INTRO =================================== -->
+<section class="pg p-ident" data-sec="Identity">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>00</b> — Introducing the identity</div>
+    <div class="abs id-stack x">
+      <div class="id-l"><span>Brand</span><em class="mono">01 — Strategy</em></div>
+      <div class="id-l o"><span>Identity</span><em class="mono">02 — Expression</em></div>
+      <div class="id-l"><span>Design</span><em class="mono">03 — System</em></div>
+    </div>
+    <p class="abs p id-p" data-r="up">One mark, one colour, one voice — engineered to work at the speed of sport, from a 16&nbsp;px favicon to a 48&nbsp;m stadium screen.</p>
+    <div class="abs id-stage">
+      <svg class="id-grid" viewBox="0 0 800 300" aria-hidden="true">
+        <path d="M0 100H800M0 200H800M0 150H800" /><path d="M60 0V300M180 0V300M740 0V300M400 0V300" />
+        <path d="M78 320L161 -20M200 320L283 -20" class="ang"/>
+      </svg>
+      <svg class="id-logo" viewBox="-20 -10 822 120" aria-label="KAIROX logo"><g transform="matrix(1 0 -0.2126 1 21.26 0)"><g class="id-mk"><path class="id-b" d="M0 0H22V100H0Z"/><path class="id-c" d="M28 0H60L100 50L60 100H28L68 50Z"/></g><g class="id-wm" transform="translate(140 0)"></g></g></svg>
+      <div class="id-spec mono"><span data-scr="Kick mark — 2 pieces">Kick mark — 2 pieces</span><span data-scr="12° forward lean">12° forward lean</span><span data-scr="Volt #C8FF2E">Volt #C8FF2E</span><span data-scr="Archivo Expanded">Archivo Expanded</span></div>
+      <i class="id-sweep"></i>
+    </div>
+    <div class="abs id-pill mono"><span><b>01</b>Logo</span><span><b>02</b>Colour</span><span><b>03</b>Type</span><span><b>04</b>Graphics</span><span><b>05</b>Product</span><span><b>06</b>Retail</span><span><b>07</b>Digital</span><span><b>08</b>Social</span><span><b>09</b>Campaign</span></div>
+  </div>
+</section>
+
+<!-- 04 BRAND FILM ======================================= -->
+<section class="pg p-film" data-sec="Brand Film">
+  <video class="full" data-src="assets/video/brand-film.mp4" poster="assets/img/m02-sprinter.jpg" muted loop playsinline preload="none"></video>
+  <div class="film-ov"></div>
+  <div class="in">
+    <div class="abs film-lab lab" data-r="fade"><b>●</b> Brand Film — 00:32</div>
+    <h2 class="abs film-t x split" data-r>Every second<br>is a <span class="vo">start line.</span></h2>
+    <div class="abs film-tc mono" data-r="fade"><span class="tc">00:00:00</span> / 00:00:32</div>
+  </div>
+</section>
+
+<!-- 05 CONTENTS ========================================= -->
+<section class="pg p-toc" data-sec="Contents">
+  <div class="in">
+    <div class="abs toc-l">
+      <div class="lab" data-r="fade">Contents</div>
+      <h2 class="x h2 split" data-r>Inside<br>the <span class="vo">book</span></h2>
+      <p class="p" data-r="up">Eighty-three frames that define how KAIROX looks, moves and speaks — online, in store and on the field.</p>
+    </div>
+    <ol class="abs toc-list">
+      <li data-r="up"><span class="num">01</span><b class="xr">Brand Core</b><i class="mono">06—11</i></li>
+      <li data-r="up"><span class="num">02</span><b class="xr">Logo</b><i class="mono">12—21</i></li>
+      <li data-r="up"><span class="num">03</span><b class="xr">Colour</b><i class="mono">22—25</i></li>
+      <li data-r="up"><span class="num">04</span><b class="xr">Typography</b><i class="mono">26—29</i></li>
+      <li data-r="up"><span class="num">05</span><b class="xr">Graphic System</b><i class="mono">30—38</i></li>
+      <li data-r="up"><span class="num">06</span><b class="xr">Product &amp; Gear</b><i class="mono">39—49</i></li>
+      <li data-r="up"><span class="num">07</span><b class="xr">Retail &amp; Stationery</b><i class="mono">50—57</i></li>
+      <li data-r="up"><span class="num">08</span><b class="xr">Digital &amp; App</b><i class="mono">58—65</i></li>
+      <li data-r="up"><span class="num">09</span><b class="xr">Social Media</b><i class="mono">66—73</i></li>
+      <li data-r="up"><span class="num">10</span><b class="xr">Campaign</b><i class="mono">74—83</i></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 06 ABOUT ============================================ -->
+<section class="pg p-about" data-sec="Brand Core">
+  <div class="ph-img about-img shade-l"><img data-par src="assets/img/m02-sprinter.jpg" alt="Sprinter in KAIROX hoodie at the start line"></div>
+  <div class="in">
+    <div class="abs about-txt">
+      <div class="lab" data-r="fade"><b>01</b> — About the brand</div>
+      <h2 class="x h2 split" data-r>Built for<br>the split<br><span class="vo">second.</span></h2>
+      <p class="p" data-r="up"><strong>KAIROX</strong> takes its name from <em>kairos</em> — the Greek idea of the decisive, opportune moment. We are a sports e-commerce and retail brand selling performance footwear, apparel and equipment across 12 sports, online and in our flagship stores.</p>
+      <p class="p" data-r="up">Our job is simple: get every athlete — first-timer or pro — to their moment, fully equipped.</p>
+    </div>
+    <div class="abs about-stats">
+      <div data-r="up"><b class="x counter" data-to="12">0</b><span class="mono">Sports</span></div>
+      <div data-r="up"><b class="x counter" data-to="38">0</b><span class="mono">Stores</span></div>
+      <div data-r="up"><b class="x"><span class="counter" data-to="24">0</span>h</b><span class="mono">Delivery</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 MISSION / VISION / VALUES ======================== -->
+<section class="pg p-mvv" data-sec="Brand Core">
+  <div class="in">
+    <div class="abs mvv-head">
+      <div class="lab" data-r="fade"><b>02</b> — Purpose</div>
+      <h2 class="x h3 split" data-r>Mission, vision<br>&amp; values</h2>
+    </div>
+    <div class="abs mvv-grid">
+      <article class="mvv-c" data-r="up"><span class="num">01</span><h3 class="xr h5">Mission</h3><p>Equip every athlete for the moment that matters — with the right gear, delivered fast, backed by people who play.</p></article>
+      <article class="mvv-c" data-r="up"><span class="num">02</span><h3 class="xr h5">Vision</h3><p>To be the most trusted sports destination in Asia by 2030 — one platform, every sport, every level.</p></article>
+      <article class="mvv-c vals" data-r="up"><span class="num">03</span><h3 class="xr h5">Values</h3>
+        <ul><li><b>Ready</b> — we show up prepared.</li><li><b>Honest</b> — real specs, real advice.</li><li><b>Fast</b> — no wasted moments.</li><li><b>Together</b> — sport is a team game.</li></ul>
+      </article>
+    </div>
+    <svg class="abs mvv-mk logo" viewBox="0 0 122 100"><use href="#mk"/></svg>
+  </div>
+</section>
+
+<!-- 08 STATEMENT ======================================== -->
+<section class="pg vb p-statement" data-sec="Brand Core">
+  <div class="in">
+    <div class="st-rows">
+      <div class="marq x" data-marq="-1"><span>Own the moment</span><span class="out-ob">Own the moment</span><span>Own the moment</span><span class="out-ob">Own the moment</span></div>
+      <div class="marq x" data-marq="1"><span class="out-ob">Start · Push · Finish</span><span>Start · Push · Finish</span><span class="out-ob">Start · Push · Finish</span><span>Start · Push · Finish</span></div>
+      <div class="marq x" data-marq="-1"><span>Every sport</span><span class="out-ob">Every level</span><span>Every sport</span><span class="out-ob">Every level</span></div>
+    </div>
+    <div class="abs st-cap mono">Brand line — used as sign-off on every campaign</div>
+  </div>
+</section>
+
+<!-- 09 AUDIENCE ========================================= -->
+<section class="pg p-aud" data-sec="Brand Core">
+  <div class="in">
+    <div class="abs aud-head">
+      <div class="lab" data-r="fade"><b>03</b> — Audience</div>
+      <h2 class="x h3 split" data-r>Who we<br>play for</h2>
+    </div>
+    <div class="abs aud-grid">
+      <article class="aud-c" data-r="up" data-tilt><div class="card"><img src="assets/img/m20-runner.jpg" alt=""></div><span class="num">P—01</span><h3 class="xr h5">The Committed</h3><p>18–30, trains 4+ times a week, buys online, compares specs, follows athletes.</p></article>
+      <article class="aud-c" data-r="up" data-tilt><div class="card"><img src="assets/img/m19-basketball.jpg" alt=""></div><span class="num">P—02</span><h3 class="xr h5">The Team Player</h3><p>Club and school teams, buys in bulk, needs kits, balls and fast restock.</p></article>
+      <article class="aud-c" data-r="up" data-tilt><div class="card"><img src="assets/img/m21-football.jpg" alt=""></div><span class="num">P—03</span><h3 class="xr h5">The Lifestyle Athlete</h3><p>Wears sport every day, shops in store, values design as much as performance.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 10 PERSONALITY ====================================== -->
+<section class="pg lt p-pers" data-sec="Brand Core">
+  <div class="in">
+    <div class="abs pers-head">
+      <div class="lab" data-r="fade"><b>04</b> — Personality</div>
+      <h2 class="x h3 split" data-r>Confident,<br>never loud.</h2>
+      <p class="p" data-r="up">Where KAIROX sits on each scale. Use these to judge every headline, image and interaction.</p>
+    </div>
+    <div class="abs pers-sl">
+      <div class="sl" data-v="78"><span>Playful</span><i><b></b></i><span>Focused</span></div>
+      <div class="sl" data-v="64"><span>Classic</span><i><b></b></i><span>Progressive</span></div>
+      <div class="sl" data-v="30"><span>Exclusive</span><i><b></b></i><span>Inclusive</span></div>
+      <div class="sl" data-v="82"><span>Calm</span><i><b></b></i><span>Energetic</span></div>
+      <div class="sl" data-v="70"><span>Technical</span><i><b></b></i><span>Human</span></div>
+      <div class="sl" data-v="58"><span>Premium</span><i><b></b></i><span>Accessible</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 MOODBOARD ======================================== -->
+<section class="pg p-mood" data-sec="Brand Core">
+  <div class="in">
+    <div class="abs mood-head">
+      <div class="lab" data-r="fade"><b>05</b> — Moodboard</div>
+      <h2 class="x h3 split" data-r>Night light,<br>sharp edges.</h2>
+    </div>
+    <div class="abs mood-grid">
+      <div class="card m1" data-r="clip"><img data-par src="assets/img/m02-sprinter.jpg" alt=""></div>
+      <div class="card m2" data-r="clip"><img data-par src="assets/img/m13-stadium.jpg" alt=""></div>
+      <div class="card m3" data-r="clip"><img data-par src="assets/img/m01-shoe.jpg" alt=""></div>
+      <div class="card m4 sw" style="background:var(--vo);color:var(--ob)" data-r="clip"><span class="mono" style="font-size:.6cqw">Volt</span><b class="x" style="font-size:1.1cqw">#C8FF2E</b></div>
+      <div class="card m5" data-r="clip"><img data-par src="assets/img/m27-tracksuit.jpg" alt=""></div>
+      <div class="card m6" data-r="clip"><img data-par src="assets/img/m05-store-int.jpg" alt=""></div>
+      <div class="card m7" data-r="clip"><img data-par src="assets/img/m22-boxing.jpg" alt=""></div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 DIVIDER — LOGO =================================== -->
+<section class="pg div" data-sec="Logo">
+  <div class="bgnum">02</div>
+  <div class="sub mono" data-r="fade"><span>Chapter 02</span><span>Frames 12—21</span></div>
+  <div class="t"><h2 class="h1 x split" data-r>Logo</h2></div>
+  <div class="bar" data-r="bar"></div>
+</section>
+
+<!-- 13 PRIMARY LOGO ===================================== -->
+<section class="pg p-logo" data-sec="Logo">
+  <div class="logo-glow"></div>
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>06</b> — Primary lockup</div>
+    <svg class="abs logo-main logo" viewBox="0 0 782 100" style="--mk:var(--vo)" data-draw><use href="#lk"/></svg>
+    <p class="abs p logo-p" data-r="up">The primary lockup pairs the <strong>Kick mark</strong> with the custom <strong>KAIROX wordmark</strong>. Both lean forward at exactly 12° — the angle of a sprinter leaving the blocks.</p>
+    <div class="abs logo-specs mono" data-r="fade"><span>Mark : Wordmark — 1 : 4.6</span><span>Lean — 12°</span><span>Gap — 1 stem</span></div>
+  </div>
+</section>
+
+<!-- 14 LOGO CONCEPT ===================================== -->
+<section class="pg p-concept" data-sec="Logo">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>07</b> — Concept</div>
+    <h2 class="abs x h3 split cc-t" data-r>Stillness + Speed<br>= <span class="vo">the Moment</span></h2>
+    <div class="abs cc-eq">
+      <div class="cc-i" data-r="up"><svg viewBox="0 0 40 100"><path d="M10 0H32V100H10Z" fill="var(--ch)"/></svg><span class="mono">The Block<br><i>stillness, readiness</i></span></div>
+      <b class="cc-op x" data-r="fade">+</b>
+      <div class="cc-i" data-r="up"><svg viewBox="0 0 80 100"><path d="M8 0H40L80 50L40 100H8L48 50Z" fill="var(--ch)"/></svg><span class="mono">The Chevron<br><i>forward motion</i></span></div>
+      <b class="cc-op x" data-r="fade">+</b>
+      <div class="cc-i" data-r="up"><svg viewBox="0 0 100 100"><path d="M10 92L84 20" stroke="var(--vo)" stroke-width="5" fill="none"/><text x="10" y="40" fill="var(--st)" font-family="JetBrains Mono" font-size="12">12°</text><path d="M10 92H96" stroke="var(--st)" stroke-width="1" stroke-dasharray="3 3"/></svg><span class="mono">The Lean<br><i>12° launch angle</i></span></div>
+      <b class="cc-op x" data-r="fade">=</b>
+      <div class="cc-i res" data-r="up"><svg viewBox="0 0 122 100" class="logo" style="color:var(--vo)"><use href="#mk"/></svg><span class="mono">Kick mark<br><i>the moment of launch</i></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 15 MARK CONSTRUCTION ================================ -->
+<section class="pg p-cons" data-sec="Logo">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>08</b> — Mark construction</div>
+    <h2 class="abs x h4 split" style="top:8.4cqw;left:4cqw" data-r>Built on a<br>100-unit grid</h2>
+    <p class="abs p" style="left:4cqw;bottom:6cqw;max-width:24cqw" data-r="up">Stem width = 22 u. Gap = 6 u. Chevron stroke = 32 u. The whole mark is sheared 12° — never rotated — so verticals lean while horizontals stay level.</p>
+    <svg class="abs cons-svg" viewBox="-40 -30 220 160" data-cons>
+      <g class="gridl" stroke="rgba(241,239,234,.09)" stroke-width=".3">
+        <path d="M-40 0H180M-40 25H180M-40 50H180M-40 75H180M-40 100H180M0 -30V130M22 -30V130M28 -30V130M60 -30V130M68 -30V130M100 -30V130M121 -30V130"/>
+      </g>
+      <g transform="matrix(1 0 -0.2126 1 21.26 0)">
+        <g fill="rgba(200,255,46,.12)" stroke="var(--vo)" stroke-width=".5" class="cons-shape"><use href="#g-mark"/></g>
+        <circle cx="68" cy="50" r="18" fill="none" stroke="rgba(241,239,234,.35)" stroke-width=".35" stroke-dasharray="1.5 1.5"/>
+        <path d="M28 0L68 50L28 100M60 0L100 50L60 100" fill="none" stroke="rgba(241,239,234,.35)" stroke-width=".3"/>
+      </g>
+      <path d="M0 100L21.26 0" stroke="var(--em)" stroke-width=".5"/>
+      <path d="M0 100V60" stroke="var(--em)" stroke-width=".3" stroke-dasharray="1 1"/>
+      <path d="M0 70A30 30 0 0 1 6.3 70.7" fill="none" stroke="var(--em)" stroke-width=".4"/>
+      <text x="5" y="66" fill="var(--em)" font-family="JetBrains Mono" font-size="4.5">12°</text>
+      <g font-family="JetBrains Mono" font-size="4" fill="var(--st)">
+        <text x="11" y="-8" text-anchor="middle">22u</text><text x="46" y="-8" text-anchor="middle">32u</text><text x="25" y="122" text-anchor="middle">6u</text>
+        <text x="-36" y="52">100u</text>
+      </g>
+      <path d="M-28 0V100" stroke="var(--st)" stroke-width=".3"/>
+    </svg>
+  </div>
+</section>
+
+<!-- 16 WORDMARK ========================================= -->
+<section class="pg lt p-word" data-sec="Logo">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>09</b> — Wordmark</div>
+    <h2 class="abs x h4 split" style="top:8.4cqw;left:4cqw" data-r>Custom drawn,<br>stencil cut.</h2>
+    <svg class="abs word-svg" viewBox="-20 -40 690 190">
+      <g stroke="rgba(11,12,15,.25)" stroke-width=".5" stroke-dasharray="3 3"><path d="M-20 0H670M-20 100H670M-20 50H670"/></g>
+      <g transform="matrix(1 0 -0.2126 1 21.26 0)" fill="var(--ob)"><use href="#g-word"/></g>
+      <g transform="matrix(1 0 -0.2126 1 21.26 0)" fill="none" stroke="var(--em)" stroke-width=".8">
+        <path d="M22 -12V112M28 -12V112"/><path d="M134 100L158 36L182 100" stroke-dasharray="2 2"/><circle cx="438" cy="50" r="50"/><circle cx="438" cy="50" r="28"/>
+      </g>
+      <g font-family="JetBrains Mono" font-size="9" fill="rgba(11,12,15,.6)"><text x="-18" y="-8">Cap height 100</text><text x="-18" y="140">Baseline 0</text><text x="200" y="-8">Λ — no crossbar</text><text x="400" y="-8">Stadium O</text><text x="0" y="-22">Stencil cut — echoes the mark</text></g>
+    </svg>
+    <div class="abs word-notes" data-r="up">
+      <div><span class="num ob">A</span><p>The crossbar is removed from A to keep the wordmark open and fast at small sizes.</p></div>
+      <div><span class="num ob">K</span><p>K uses the same 6-unit stencil cut as the mark — a quiet link between both parts.</p></div>
+      <div><span class="num ob">O</span><p>The stadium-shaped O nods to the running track.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 17 CLEARSPACE ======================================= -->
+<section class="pg p-clear" data-sec="Logo">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>10</b> — Clear space &amp; minimum size</div>
+    <h2 class="abs x h4 split" style="top:8.4cqw;left:4cqw" data-r>Give it<br>room to run.</h2>
+    <div class="abs clr-box" data-r="scale">
+      <div class="clr-in"><svg class="logo" viewBox="0 0 782 100" style="--mk:var(--vo)"><use href="#lk"/></svg></div>
+      <span class="k k1"><svg viewBox="0 0 122 100"><use href="#mk"/></svg></span><span class="k k2"><svg viewBox="0 0 122 100"><use href="#mk"/></svg></span><span class="k k3"><svg viewBox="0 0 122 100"><use href="#mk"/></svg></span><span class="k k4"><svg viewBox="0 0 122 100"><use href="#mk"/></svg></span>
+      <span class="mono clr-l">x = height of the Kick mark</span>
+    </div>
+    <div class="abs clr-min" data-r="up">
+      <div><svg class="logo" viewBox="0 0 782 100" style="width:9cqw;--mk:var(--vo)"><use href="#lk"/></svg><span class="mono">Print 30 mm · Digital 120 px</span></div>
+      <div><svg class="logo" viewBox="0 0 122 100" style="width:2.2cqw;color:var(--vo)"><use href="#mk"/></svg><span class="mono">Mark only 8 mm · 24 px</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 18 VARIATIONS ======================================= -->
+<section class="pg p-vars" data-sec="Logo">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>11</b> — Logo family</div>
+    <h2 class="abs x h4 split" style="top:8.4cqw;left:4cqw" data-r>Four lockups,<br>one system.</h2>
+    <div class="abs var-grid">
+      <div class="var-c" data-r="up" data-tilt><svg class="logo" viewBox="0 0 782 100" style="width:80%;--mk:var(--vo)"><use href="#lk"/></svg><span class="mono">A — Horizontal (primary)</span></div>
+      <div class="var-c" data-r="up" data-tilt><svg class="logo" viewBox="0 0 642 290" style="width:46%;--mk:var(--vo)"><use href="#st"/></svg><span class="mono">B — Stacked</span></div>
+      <div class="var-c vb" data-r="up" data-tilt><svg class="logo" viewBox="0 0 122 100" style="width:26%;color:var(--ob)"><use href="#mk"/></svg><span class="mono">C — Kick mark</span></div>
+      <div class="var-c lt" data-r="up" data-tilt><svg class="logo" viewBox="0 0 642 100" style="width:72%;color:var(--ob)"><use href="#wm"/></svg><span class="mono">D — Wordmark</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 19 LOGO ON COLOUR =================================== -->
+<section class="pg p-oncol" data-sec="Logo">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>12</b> — Colour versions</div>
+    <div class="abs oc-grid">
+      <div class="oc" style="background:var(--ob)" data-r="clip"><svg class="logo" viewBox="0 0 782 100" style="color:var(--ch);--mk:var(--vo)"><use href="#lk"/></svg><span class="mono">Chalk + Volt on Obsidian</span></div>
+      <div class="oc" style="background:var(--vo)" data-r="clip"><svg class="logo" viewBox="0 0 782 100" style="color:var(--ob)"><use href="#lk"/></svg><span class="mono ob">Obsidian on Volt</span></div>
+      <div class="oc" style="background:var(--ch)" data-r="clip"><svg class="logo" viewBox="0 0 782 100" style="color:var(--ob)"><use href="#lk"/></svg><span class="mono ob">Obsidian on Chalk</span></div>
+      <div class="oc" style="background:var(--gr)" data-r="clip"><svg class="logo" viewBox="0 0 782 100" style="color:var(--ch);--mk:var(--vo)"><use href="#lk"/></svg><span class="mono">On Graphite</span></div>
+      <div class="oc photo" data-r="clip"><img src="assets/img/m21-football.jpg" alt=""><svg class="logo" viewBox="0 0 782 100" style="color:var(--ch);--mk:var(--vo)"><use href="#lk"/></svg><span class="mono">On photography — dark areas only</span></div>
+      <div class="oc" style="background:var(--em)" data-r="clip"><svg class="logo" viewBox="0 0 782 100" style="color:var(--ob)"><use href="#lk"/></svg><span class="mono ob">Ember — sale moments only</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 20 MISUSE =========================================== -->
+<section class="pg lt p-mis" data-sec="Logo">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>13</b> — Misuse</div>
+    <h2 class="abs x h4 split" style="top:8.4cqw;left:4cqw" data-r>Don't break<br>the lean.</h2>
+    <div class="abs mis-grid">
+      <div class="mis" data-r="up"><div class="mb"><svg class="logo" viewBox="0 0 782 100" style="transform:rotate(-24deg)"><use href="#lk"/></svg><span class="no"></span></div><span class="mono">Don't rotate</span></div>
+      <div class="mis" data-r="up"><div class="mb"><svg class="logo" viewBox="0 0 782 100" style="transform:scaleX(.6)"><use href="#lk"/></svg><span class="no"></span></div><span class="mono">Don't squash</span></div>
+      <div class="mis" data-r="up"><div class="mb"><svg class="logo" viewBox="0 0 782 100" style="transform:scaleX(-1)"><use href="#lk"/></svg><span class="no"></span></div><span class="mono">Don't mirror</span></div>
+      <div class="mis" data-r="up"><div class="mb"><svg class="logo" viewBox="0 0 782 100" style="color:#3b6cff;--mk:#ff3bd4"><use href="#lk"/></svg><span class="no"></span></div><span class="mono">No off-palette colours</span></div>
+      <div class="mis" data-r="up"><div class="mb"><svg class="logo" viewBox="0 0 782 100" style="filter:drop-shadow(.4cqw .4cqw 0 #ff5a1f)"><use href="#lk"/></svg><span class="no"></span></div><span class="mono">No effects or shadows</span></div>
+      <div class="mis" data-r="up"><div class="mb" style="background:linear-gradient(90deg,#c8ff2e,#f1efea)"><svg class="logo" viewBox="0 0 782 100" style="color:var(--ch)"><use href="#lk"/></svg><span class="no"></span></div><span class="mono">Keep contrast</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 21 3D LOGO MOTION =================================== -->
+<section class="pg p-3d" data-sec="Logo">
+  <video class="full" data-src="assets/video/logo-lockup.mp4" poster="assets/video/logo-lockup-poster.jpg" muted loop playsinline preload="none"></video>
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>14</b> — 3D logo &amp; sonic sting</div>
+    <h2 class="abs x h4 split" style="bottom:6cqw;left:4cqw" data-r>The logo<br>in <span class="vo">motion.</span></h2>
+    <div class="abs l3-mini" data-r="scale"><video data-src="assets/video/logo-mark.mp4" poster="assets/video/logo-mark-poster.jpg" muted loop playsinline preload="none"></video><span class="mono">Kick mark — 5s loop</span></div>
+    <p class="abs p" style="right:4cqw;bottom:6cqw;max-width:22cqw;text-align:right" data-r="up">Use the 3D lockup for film openers, store screens and event LED. Satin Volt metal, chalk enamel, obsidian floor. Always reveal from the side — the logo turns <strong>toward</strong> the viewer, never away.</p>
+  </div>
+</section>
+
+<!-- 22 DIVIDER — COLOUR ================================= -->
+<section class="pg div vb" data-sec="Colour">
+  <div class="bgnum">03</div>
+  <div class="sub mono" data-r="fade"><span>Chapter 03</span><span>Frames 22—25</span></div>
+  <div class="t"><h2 class="h1 x split" data-r>Colour</h2></div>
+  <div class="bar" data-r="bar"></div>
+</section>
+
+<!-- 23 PRIMARY PALETTE ================================== -->
+<section class="pg p-pal" data-sec="Colour">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>15</b> — Primary palette</div>
+    <div class="abs pal-row">
+      <div class="sw pal" style="background:var(--ob);box-shadow:inset 0 0 0 1px var(--ln)" data-r="pal"><span class="nm x">Obsidian</span><span class="cd">HEX #0B0C0F<br>RGB 11 12 15<br>CMYK 75 65 60 85<br>PMS Black 6 C</span></div>
+      <div class="sw pal" style="background:var(--vo);color:var(--ob)" data-r="pal"><span class="nm x">Volt</span><span class="cd">HEX #C8FF2E<br>RGB 200 255 46<br>CMYK 25 0 90 0<br>PMS 375 C</span></div>
+      <div class="sw pal" style="background:var(--ch);color:var(--ob)" data-r="pal"><span class="nm x">Chalk</span><span class="cd">HEX #F1EFEA<br>RGB 241 239 234<br>CMYK 4 3 6 0<br>PMS 11-0601 TCX</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 24 SECONDARY PALETTE ================================ -->
+<section class="pg p-pal2" data-sec="Colour">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>16</b> — Support palette &amp; tints</div>
+    <h2 class="abs x h4 split" style="top:8.4cqw;left:4cqw" data-r>Support,<br>never lead.</h2>
+    <div class="abs pal2">
+      <div class="p2" data-r="up"><div class="tints"><i style="background:#2A2C31"></i><i style="background:#3d4047"></i><i style="background:#55585f"></i><i style="background:#6f7279"></i></div><b class="xr">Graphite</b><span class="mono">#2A2C31 · Surfaces, cards</span></div>
+      <div class="p2" data-r="up"><div class="tints"><i style="background:#8A8D93"></i><i style="background:#a3a6ab"></i><i style="background:#bcbec2"></i><i style="background:#d6d7d9"></i></div><b class="xr">Steel</b><span class="mono">#8A8D93 · Captions, UI</span></div>
+      <div class="p2" data-r="up"><div class="tints"><i style="background:#FF5A1F"></i><i style="background:#ff7b4c"></i><i style="background:#ff9d79"></i><i style="background:#ffbea6"></i></div><b class="xr">Ember</b><span class="mono">#FF5A1F · Sale, alerts only</span></div>
+      <div class="p2" data-r="up"><div class="tints"><i style="background:#C8FF2E"></i><i style="background:#d6ff63"></i><i style="background:#e3ff97"></i><i style="background:#f1ffcb"></i></div><b class="xr">Volt tints</b><span class="mono">100 · 75 · 50 · 25</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 25 RATIO & GRADIENTS ================================ -->
+<section class="pg p-ratio" data-sec="Colour">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>17</b> — Proportion &amp; light</div>
+    <h2 class="abs x h4 split" style="top:8.4cqw;left:4cqw" data-r>70 / 20 / 10</h2>
+    <div class="abs ratio-bar" data-r="fade"><i style="--w:70%;background:var(--ob);box-shadow:inset 0 0 0 1px var(--ln)"><span class="mono">Obsidian 70</span></i><i style="--w:20%;background:var(--ch);color:var(--ob)"><span class="mono">Chalk 20</span></i><i style="--w:10%;background:var(--vo);color:var(--ob)"><span class="mono">Volt 10</span></i></div>
+    <div class="abs grads">
+      <div class="gd" style="background:radial-gradient(120% 90% at 80% 100%,#C8FF2E 0%,#5d7a12 22%,#0B0C0F 62%)" data-r="up"><span class="mono">Volt Flare — hero backdrops</span></div>
+      <div class="gd" style="background:linear-gradient(102deg,#0B0C0F 30%,#2A2C31 70%,#8A8D93 120%)" data-r="up"><span class="mono">Night Steel — UI surfaces</span></div>
+      <div class="gd" style="background:linear-gradient(102deg,#FF5A1F 0%,#C8FF2E 100%);color:var(--ob)" data-r="up"><span class="mono">Heat — sale campaigns only</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 26 DIVIDER — TYPE =================================== -->
+<section class="pg div" data-sec="Typography">
+  <div class="bgnum">04</div>
+  <div class="sub mono" data-r="fade"><span>Chapter 04</span><span>Frames 26—29</span></div>
+  <div class="t"><h2 class="h1 x split" data-r style="font-size:8.4cqw">Typography</h2></div>
+  <div class="bar" data-r="bar"></div>
+</section>
+
+<!-- 27 PRIMARY TYPEFACE ================================= -->
+<section class="pg p-type1" data-sec="Typography">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>18</b> — Primary typeface</div>
+    <div class="abs t1-big x" data-r="up">Aa</div>
+    <div class="abs t1-info">
+      <h2 class="xr h3 split" data-r>Archivo<br><span class="vo">Expanded</span></h2>
+      <p class="p" data-r="up">A grotesque with a variable width axis. We use it <strong>Expanded Black Italic</strong> for headlines — wide and leaning like the wordmark — and at normal width for body copy.</p>
+      <div class="t1-w" data-r="up"><span style="font-weight:300">Light</span><span style="font-weight:400">Regular</span><span style="font-weight:600">Semibold</span><span style="font-weight:800;font-style:italic;font-stretch:125%">Black Italic X</span></div>
+      <div class="t1-glyph" data-r="up">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 !?&amp;@#%→</div>
+    </div>
+    <div class="abs t1-axis" data-r="fade"><span class="mono">Width axis</span><b class="xr t1-anim">Moment</b></div>
+  </div>
+</section>
+
+<!-- 28 SECONDARY TYPEFACE =============================== -->
+<section class="pg lt p-type2" data-sec="Typography">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>19</b> — Secondary typeface</div>
+    <div class="abs t2-big" data-r="up">01:24.08</div>
+    <div class="abs t2-info">
+      <h2 class="xr h3 split" data-r>JetBrains<br>Mono</h2>
+      <p class="p" data-r="up">The data voice of KAIROX. Used for specs, prices, labels, timers and captions — always uppercase with +4% tracking. Like a race clock: precise and honest.</p>
+      <div class="t2-spec mono" data-r="up"><span>Weight</span><b>420 g</b><span>Drop</span><b>8 mm</b><span>Stack</span><b>36 / 28</b><span>Price</span><b>₹ 12,999</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- 29 HIERARCHY ======================================== -->
+<section class="pg p-hier" data-sec="Typography">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>20</b> — Type hierarchy</div>
+    <div class="abs hier">
+      <div class="hr-row" data-r="up"><span class="mono">Display · Black Italic X · 120/96</span><b class="x" style="font-size:5.4cqw">Run the city</b></div>
+      <div class="hr-row" data-r="up"><span class="mono">H1 · Black Italic X · 64/56</span><b class="x" style="font-size:3cqw">New season drop</b></div>
+      <div class="hr-row" data-r="up"><span class="mono">H2 · Bold Expanded · 32/36</span><b class="xr" style="font-size:1.8cqw">Engineered for the long game</b></div>
+      <div class="hr-row" data-r="up"><span class="mono">Body · Regular · 16/26</span><b style="font-size:1.05cqw;font-weight:400;line-height:1.5;max-width:40cqw">Breathable knit upper, carbon-infused plate and a responsive foam that gives back on every stride.</b></div>
+      <div class="hr-row" data-r="up"><span class="mono">Label · Mono · 11/16</span><b class="mono" style="font-size:.75cqw;color:var(--vo)">In stock · Free 24h delivery · Size 42</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- 30 DIVIDER — GRAPHICS =============================== -->
+<section class="pg div vb" data-sec="Graphic System">
+  <div class="bgnum">05</div>
+  <div class="sub mono" data-r="fade"><span>Chapter 05</span><span>Frames 30—38</span></div>
+  <div class="t"><h2 class="h1 x split" data-r>Graphics</h2></div>
+  <div class="bar" data-r="bar"></div>
+</section>
+
+<!-- 31 SPLIT & STRIKE =================================== -->
+<section class="pg p-strike" data-sec="Graphic System">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>21</b> — Core elements</div>
+    <h2 class="abs x h4 split" style="top:8.4cqw;left:4cqw" data-r>The Strike<br>&amp; the Split</h2>
+    <div class="abs sk-stage">
+      <div class="sk-c" data-r="up"><div class="sk-demo strike"><i></i><i></i><i></i></div><b class="xr">The Strike</b><p>12° bars of Volt used to cut through layouts, frame headlines and mark progress.</p></div>
+      <div class="sk-c" data-r="up"><div class="sk-demo splitd"><span class="x">SPLIT</span><span class="x">SPLIT</span></div><b class="xr">The Split</b><p>The 6-unit stencil gap from the mark, applied to images and type as a cut.</p></div>
+      <div class="sk-c" data-r="up"><div class="sk-demo chev"><svg viewBox="0 0 122 100"><use href="#mk"/></svg><svg viewBox="0 0 122 100"><use href="#mk"/></svg><svg viewBox="0 0 122 100"><use href="#mk"/></svg></div><b class="xr">The Run</b><p>Repeated chevrons signal direction — next, faster, forward. Max three in a row.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 32 PATTERN ========================================== -->
+<section class="pg p-pattern" data-sec="Graphic System">
+  <canvas id="pattern" class="full"></canvas>
+  <div class="in">
+    <div class="abs pat-card" data-r="up">
+      <div class="lab"><b>22</b> — Pattern</div>
+      <h2 class="x h3">Kick Field</h2>
+      <p class="p">A field of Kick marks on a 12° grid. Each mark turns toward the moment — here, your cursor. Use as live backgrounds, packaging prints and store walls.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 33 PATTERN SYSTEM =================================== -->
+<section class="pg p-pat2" data-sec="Graphic System">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>23</b> — Pattern family</div>
+    <div class="abs pat-grid">
+      <div class="pt pt1" data-r="clip"><span class="mono">01 — Kick Field</span></div>
+      <div class="pt pt2" data-r="clip"><span class="mono ob">02 — Track Lines</span></div>
+      <div class="pt pt3" data-r="clip"><span class="mono">03 — Run Chevrons</span></div>
+      <div class="pt pt4" data-r="clip"><span class="mono ob">04 — Stencil Grid</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 34 ICONOGRAPHY ====================================== -->
+<section class="pg p-icons" data-sec="Graphic System">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>24</b> — Iconography</div>
+    <h2 class="abs x h4 split" style="top:8.4cqw;left:4cqw" data-r>Sport icons,<br>leaning in.</h2>
+    <p class="abs p" style="left:4cqw;bottom:6cqw;max-width:20cqw" data-r="up">24-unit grid, 2-unit stroke, square caps and a 12° lean on every vertical — the icons run the same direction as the logo.</p>
+    <div class="abs ico-grid" id="icons"></div>
+  </div>
+</section>
+
+<!-- 35 GRID ============================================= -->
+<section class="pg lt p-grid" data-sec="Graphic System">
+  <div class="gridov"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>25</b> — Layout grid</div>
+    <div class="abs gl-demo" data-r="up">
+      <div class="gl-img"><img src="assets/img/m20-runner.jpg" alt=""></div>
+      <div class="gl-txt"><span class="mono">New season — 02</span><b class="x">Run<br>the city</b><p>12 columns, 4% outer margin, 1.2% gutter. Headlines hang from the top-left; images bleed off one edge.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 36 PHOTOGRAPHY ====================================== -->
+<section class="pg p-photo" data-sec="Graphic System">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>26</b> — Photography</div>
+    <h2 class="abs x h4 split" style="top:8.4cqw;left:4cqw" data-r>Shot at<br>the edge<br>of light.</h2>
+    <div class="abs ph-grid">
+      <div class="card" data-r="clip"><img data-par src="assets/img/m19-basketball.jpg" alt=""></div>
+      <div class="card" data-r="clip"><img data-par src="assets/img/m20-runner.jpg" alt=""></div>
+      <div class="card" data-r="clip"><img data-par src="assets/img/m21-football.jpg" alt=""></div>
+    </div>
+    <ul class="abs ph-rules mono" data-r="up"><li><i class="vo">+</i> Low key, single hard light</li><li><i class="vo">+</i> Volt rim or practical light</li><li><i class="vo">+</i> Real effort — sweat, chalk, rain</li><li><i class="em">×</i> No stock smiles or flat daylight</li></ul>
+  </div>
+</section>
+
+<!-- 37 MOTION =========================================== -->
+<section class="pg p-motion" data-sec="Graphic System">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>27</b> — Motion principles</div>
+    <h2 class="abs x h4 split" style="top:8.4cqw;left:4cqw" data-r>Move like<br>a sprinter.</h2>
+    <div class="abs mo-grid">
+      <div class="mo" data-r="up"><div class="mo-st"><i class="mo-a launch"></i></div><b class="xr">01 Launch</b><span class="mono">Fast out · ease-out-expo · 600 ms</span></div>
+      <div class="mo" data-r="up"><div class="mo-st"><i class="mo-a lean"></i></div><b class="xr">02 Lean</b><span class="mono">Enter on 12° · never straight</span></div>
+      <div class="mo" data-r="up"><div class="mo-st"><i class="mo-a cut"></i><i class="mo-a cut b"></i></div><b class="xr">03 Cut</b><span class="mono">Hard cuts on the beat · 2 frames</span></div>
+      <div class="mo" data-r="up"><div class="mo-st"><svg class="mo-k" viewBox="0 0 122 100"><use href="#mk"/></svg></div><b class="xr">04 Finish</b><span class="mono">Settle on the mark · hold 1 s</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 38 TONE OF VOICE ==================================== -->
+<section class="pg vb p-voice" data-sec="Graphic System">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>28</b> — Tone of voice</div>
+    <h2 class="abs x h3 split" style="top:8.4cqw;left:4cqw" data-r>Short.<br>Sharp.<br>On your side.</h2>
+    <div class="abs vo-grid">
+      <div class="vo-c" data-r="up"><span class="mono">We say</span><b class="x">“Your next PB ships tonight.”</b></div>
+      <div class="vo-c no-c" data-r="up"><span class="mono">Not</span><b class="x">“Unlock unparalleled athletic synergy!”</b></div>
+      <div class="vo-c" data-r="up"><span class="mono">We say</span><b class="x">“Wrong size? Swap it in store, free.”</b></div>
+      <div class="vo-c no-c" data-r="up"><span class="mono">Not</span><b class="x">“Returns subject to terms &amp; conditions.”</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- 39 DIVIDER — PRODUCT ================================ -->
+<section class="pg div" data-sec="Product">
+  <div class="bgnum">06</div>
+  <div class="sub mono" data-r="fade"><span>Chapter 06</span><span>Frames 39—49</span></div>
+  <div class="t"><h2 class="h1 x split" data-r>Product</h2></div>
+  <div class="bar" data-r="bar"></div>
+</section>
+
+<!-- 40 FOOTWEAR ========================================= -->
+<section class="pg p-hero-img" data-sec="Product">
+  <div class="ph-img" style="inset:0"><img data-par src="assets/img/m01-shoe.jpg" alt="KAIROX performance running shoe"></div>
+  <div class="in">
+    <div class="abs hi-cap" data-r="up"><div class="lab"><b>29</b> — Footwear</div><h2 class="x h3">KX—01<br>Velocity</h2><span class="mono hi-spec">Logo placement — Kick mark on quarter, wordmark on heel tab</span></div>
+  </div>
+</section>
+
+<!-- 41 APPAREL ========================================== -->
+<section class="pg p-trio" data-sec="Product">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>30</b> — Apparel</div>
+    <div class="abs trio">
+      <figure class="card big" data-r="clip"><img data-par src="assets/img/m15-hoodie.jpg" alt=""><figcaption class="mono">Training hoodie</figcaption></figure>
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m08-jersey.jpg" alt=""><figcaption class="mono">Match jersey</figcaption></figure>
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m27-tracksuit.jpg" alt=""><figcaption class="mono">Track suit</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 42 TEAM SPORTS ====================================== -->
+<section class="pg p-duo" data-sec="Product">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>31</b> — Team sports equipment</div>
+    <div class="abs duo">
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m07-balls.jpg" alt=""><figcaption class="mono">Football &amp; basketball</figcaption></figure>
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m18-cricket.jpg" alt=""><figcaption class="mono">Cricket</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 43 RACKET & COMBAT ================================== -->
+<section class="pg p-duo" data-sec="Product">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>32</b> — Racket &amp; combat</div>
+    <div class="abs duo">
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m17-tennis.jpg" alt=""><figcaption class="mono">Tennis</figcaption></figure>
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m22-boxing.jpg" alt=""><figcaption class="mono">Boxing</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 44 SMART GEAR ======================================= -->
+<section class="pg p-watch" data-sec="Product">
+  <div class="ph-img" style="inset:0 47% 0 0"><img data-par src="assets/img/m29-watch.jpg" alt="KAIROX smartwatch on an athlete's wrist"></div>
+  <div class="in">
+    <div class="abs wt-r">
+      <div class="lab" data-r="fade"><b>33</b> — Smart gear</div>
+      <h2 class="x h4 split" data-r>Time is a<br>teammate.</h2>
+      <div class="wt-row">
+        <div class="wt" data-r="scale">
+          <div class="wt-case"><div class="wt-scr">
+            <svg class="wt-ring" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle class="p" cx="50" cy="50" r="44"/></svg>
+            <svg class="wt-mk" viewBox="0 0 122 100"><use href="#mk"/></svg>
+            <b class="x wt-t">06:42</b>
+            <span class="mono wt-d">Tue 16 · Tempo run</span>
+            <div class="wt-c mono"><span><b>142</b>bpm</span><span><b>7.42</b>km</span><span><b>5:04</b>/km</span></div>
+          </div></div>
+          <i class="wt-crown"></i>
+        </div>
+        <figure class="card wt-card" data-r="clip"><img data-par src="assets/img/m30-watch-buds.jpg" alt=""><figcaption class="mono">KX Pulse watch &amp; KX Air buds</figcaption></figure>
+      </div>
+      <div class="wt-spec mono" data-r="fade"><span><b>Face</b>Kick mark at 12, Volt progress ring</span><span><b>Strap</b>Obsidian FKM, Volt keeper loop</span><span><b>Case</b>Wordmark laser-etched on the back</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 45 GYM ============================================== -->
+<section class="pg p-duo wide" data-sec="Product">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>34</b> — Gym &amp; strength</div>
+    <div class="abs duo">
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m31-gym-training.jpg" alt=""><figcaption class="mono">Strength training</figcaption></figure>
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m32-gym-equipment.jpg" alt=""><figcaption class="mono">Dumbbells, kettlebells &amp; plates</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 46 SWIM ============================================= -->
+<section class="pg p-duo" data-sec="Product">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>35</b> — Swim</div>
+    <div class="abs duo">
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m33-swimmer.jpg" alt=""><figcaption class="mono">Race suit &amp; cap</figcaption></figure>
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m34-swim-gear.jpg" alt=""><figcaption class="mono">Goggles, cap, towel &amp; kickboard</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 47 MORE SPORTS ====================================== -->
+<section class="pg p-trio" data-sec="Product">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>36</b> — Cycling, yoga &amp; badminton</div>
+    <div class="abs trio">
+      <figure class="card big" data-r="clip"><img data-par src="assets/img/m35-cycling.jpg" alt=""><figcaption class="mono">Cycling</figcaption></figure>
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m36-yoga.jpg" alt=""><figcaption class="mono">Yoga</figcaption></figure>
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m37-badminton.jpg" alt=""><figcaption class="mono">Badminton</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 48 ACCESSORIES ====================================== -->
+<section class="pg p-trio" data-sec="Product">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>37</b> — Accessories &amp; training</div>
+    <div class="abs trio">
+      <figure class="card big" data-r="clip"><img data-par src="assets/img/m09-accessories.jpg" alt=""><figcaption class="mono">Bottle, cap &amp; duffel</figcaption></figure>
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m16-socks.jpg" alt=""><figcaption class="mono">Socks &amp; bands</figcaption></figure>
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m23-gym.jpg" alt=""><figcaption class="mono">Training kit</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 49 PACKAGING ======================================== -->
+<section class="pg p-trio rev" data-sec="Product">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>38</b> — Packaging &amp; e-commerce</div>
+    <div class="abs trio">
+      <figure class="card big" data-r="clip"><img data-par src="assets/img/m06-packaging.jpg" alt=""><figcaption class="mono">Shoe box &amp; shopping bag</figcaption></figure>
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m25-parcel.jpg" alt=""><figcaption class="mono">Delivery parcel</figcaption></figure>
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m24-tote.jpg" alt=""><figcaption class="mono">Tote</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 50 DIVIDER — RETAIL ================================= -->
+<section class="pg div" data-sec="Retail">
+  <div class="bgnum">07</div>
+  <div class="sub mono" data-r="fade"><span>Chapter 07</span><span>Frames 50—57</span></div>
+  <div class="t"><h2 class="h1 x split" data-r>Retail</h2></div>
+  <div class="bar" data-r="bar"></div>
+</section>
+
+<!-- 51 STATIONERY ======================================= -->
+<section class="pg p-stat" data-sec="Retail">
+  <div class="ph-img" style="inset:0 38% 0 0"><img data-par src="assets/img/m03-stationery.jpg" alt="" style="object-position:0% 50%"></div>
+  <div class="in">
+    <div class="abs stat-r">
+      <div class="lab" data-r="fade"><b>39</b> — Stationery</div>
+      <h2 class="x h4 split" data-r>Cards that<br>flip fast.</h2>
+      <div class="bc3d" data-r="scale">
+        <div class="bc-in">
+          <div class="bc f"><svg class="logo" viewBox="0 0 122 100" style="color:var(--ob)"><use href="#mk"/></svg><svg class="logo bcw" viewBox="0 0 642 100" style="color:var(--ob)"><use href="#wm"/></svg></div>
+          <div class="bc b"><b class="xr">Aarav Menon</b><span class="mono">Store Lead — Kochi Flagship</span><span class="mono bcd">+91 98 4700 1200<br>aarav@kairox.store<br>kairox.store</span><svg class="logo" viewBox="0 0 122 100" style="color:var(--vo)"><use href="#mk"/></svg></div>
+        </div>
+      </div>
+      <span class="mono st" style="font-size:.6cqw">Hover / tap the card · 90 × 55 mm · 450 gsm, Volt edge paint</span>
+    </div>
+  </div>
+</section>
+
+<!-- 52 STORE EXTERIOR =================================== -->
+<section class="pg p-hero-img" data-sec="Retail">
+  <div class="ph-img" style="inset:0"><img data-par src="assets/img/m04-store-ext.jpg" alt="KAIROX flagship store exterior"></div>
+  <div class="in">
+    <div class="abs hi-cap" data-r="up"><div class="lab"><b>40</b> — Flagship store</div><h2 class="x h3">Lit like<br>a stadium.</h2><span class="mono hi-spec">Fascia — illuminated Kick mark, 2.4 m, Volt LED</span></div>
+  </div>
+</section>
+
+<!-- 53 STORE INTERIOR =================================== -->
+<section class="pg p-duo wide" data-sec="Retail">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>41</b> — Store interior</div>
+    <div class="abs duo">
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m05-store-int.jpg" alt=""><figcaption class="mono">Shoe wall &amp; track lighting</figcaption></figure>
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m28-window.jpg" alt=""><figcaption class="mono">Window display</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 54 POP-UP =========================================== -->
+<section class="pg p-hero-img" data-sec="Retail">
+  <div class="ph-img" style="inset:0"><img data-par src="assets/img/m38-popup.jpg" alt="KAIROX pop-up store in a mall"></div>
+  <div class="in">
+    <div class="abs hi-cap" data-r="up"><div class="lab"><b>42</b> — Pop-up &amp; shop-in-shop</div><h2 class="x h3">Pops up.<br>Stands out.</h2><span class="mono hi-spec">Modular 6 × 4 m kit · Volt light box · built in one night</span></div>
+  </div>
+</section>
+
+<!-- 55 CHECKOUT ========================================= -->
+<section class="pg p-pos" data-sec="Retail">
+  <div class="ph-img" style="inset:0 48% 0 0"><img data-par src="assets/img/m39-checkout.jpg" alt=""></div>
+  <div class="in">
+    <div class="abs pos-r">
+      <div class="lab" data-r="fade"><b>43</b> — Checkout &amp; loyalty</div>
+      <h2 class="x h4 split" data-r>The last touch<br>counts too.</h2>
+      <div class="pos-set">
+        <div class="gcard g" data-r="up"><div class="gc-t"><svg viewBox="0 0 122 100"><use href="#mk"/></svg><span class="mono">Gift card</span></div><b class="x">₹5,000</b><span class="mono">kairox.store/gift · Valid in every store</span></div>
+        <div class="gcard m" data-r="up"><div class="gc-t"><svg class="logo" viewBox="0 0 782 100" style="--mk:var(--vo)"><use href="#lk"/></svg><span class="mono">Club · Pro</span></div><div class="gc-b"><span class="mono">Ananya Rao<br>KX 0042 7781</span><i class="gc-bar"></i></div></div>
+        <div class="rcpt" data-r="up">
+          <svg class="logo" viewBox="0 0 782 100"><use href="#lk"/></svg>
+          <span class="c">Kochi Flagship · Store 01<br>16.12.2026 · 18:42 · Till 3</span>
+          <hr>
+          <span class="l"><i>KX—01 Velocity UK 9</i><i>12,999</i></span>
+          <span class="l"><i>Crew socks × 2</i><i>1,198</i></span>
+          <span class="l"><i>Club discount</i><i>−1,420</i></span>
+          <hr>
+          <span class="l t"><i>Total</i><i>₹12,777</i></span>
+          <span class="l"><i>Club points</i><i>+128</i></span>
+          <i class="rc-bar"></i>
+          <span class="c">Own the moment.<br>Free returns · 30 days</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 56 WAYFINDING ======================================= -->
+<section class="pg p-way" data-sec="Retail">
+  <div class="ph-img" style="inset:0 0 0 45%"><img data-par src="assets/img/m26-flags.jpg" alt=""></div>
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>44</b> — Wayfinding</div>
+    <div class="abs way-signs">
+      <div class="ws" data-r="left"><b class="x">Run</b><span class="mono">Level 1</span><i>→</i></div>
+      <div class="ws" data-r="left"><b class="x">Football</b><span class="mono">Level 1</span><i>↗</i></div>
+      <div class="ws v" data-r="left"><b class="x">Click &amp; Collect</b><span class="mono">Ground</span><i>←</i></div>
+      <div class="ws" data-r="left"><b class="x">Fitting</b><span class="mono">Level 2</span><i>↑</i></div>
+    </div>
+  </div>
+</section>
+
+<!-- 57 STAFF ============================================ -->
+<section class="pg p-hero-img" data-sec="Retail">
+  <div class="ph-img" style="inset:0"><img data-par src="assets/img/m14-staff.jpg" alt=""></div>
+  <div class="in">
+    <div class="abs hi-cap" data-r="up"><div class="lab"><b>45</b> — Team uniform</div><h2 class="x h3">The crew<br>plays too.</h2><span class="mono hi-spec">Staff tee, ID badge &amp; Volt lanyard</span></div>
+  </div>
+</section>
+
+<!-- 58 DIVIDER — DIGITAL ================================ -->
+<section class="pg div vb" data-sec="Digital">
+  <div class="bgnum">08</div>
+  <div class="sub mono" data-r="fade"><span>Chapter 08</span><span>Frames 58—65</span></div>
+  <div class="t"><h2 class="h1 x split" data-r>Digital</h2></div>
+  <div class="bar" data-r="bar"></div>
+</section>
+
+<!-- 59 WEBSITE ========================================== -->
+<section class="pg p-web" data-sec="Digital">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>46</b> — E-commerce website</div>
+    <h2 class="abs x h4 split" style="top:8.4cqw;left:4cqw" data-r>Shop at<br>race pace.</h2>
+    <div class="browser web" data-r="up" data-tilt>
+      <div class="tb"><i></i><i></i><i></i><span class="url">kairox.store</span></div>
+      <div class="web-vp"><div class="web-pg">
+        <nav class="wn"><svg class="logo" viewBox="0 0 782 100" style="--mk:var(--vo)"><use href="#lk"/></svg><span>Run</span><span>Football</span><span>Basketball</span><span>Training</span><span>Racket</span><span class="ws-r mono">Search · Bag (2)</span></nav>
+        <div class="wh"><img src="assets/img/m02-sprinter.jpg" alt=""><div class="wh-t"><span class="mono">New season</span><b class="x">Own the<br>moment</b><span class="btn">Shop now →</span></div></div>
+        <div class="wcats"><div><img src="assets/img/m01-shoe.jpg" alt=""><span class="xr">Running</span></div><div><img src="assets/img/m07-balls.jpg" alt=""><span class="xr">Team</span></div><div><img src="assets/img/m15-hoodie.jpg" alt=""><span class="xr">Apparel</span></div><div><img src="assets/img/m09-accessories.jpg" alt=""><span class="xr">Gear</span></div></div>
+        <div class="wband x">Free 24h delivery · Free returns in any store · Free 24h delivery · Free returns in any store</div>
+        <div class="wprod"><div><img src="assets/img/m01-shoe.jpg" alt=""><b>KX—01 Velocity</b><span class="mono">₹12,999</span></div><div><img src="assets/img/m16-socks.jpg" alt=""><b>Crew Sock 3-pack</b><span class="mono">₹1,299</span></div><div><img src="assets/img/m17-tennis.jpg" alt=""><b>Pro Racket 300</b><span class="mono">₹9,499</span></div><div><img src="assets/img/m22-boxing.jpg" alt=""><b>Strike Gloves 12oz</b><span class="mono">₹3,999</span></div></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 60 PRODUCT PAGE & CART ============================== -->
+<section class="pg p-pdp" data-sec="Digital">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>47</b> — Product page &amp; checkout</div>
+    <h2 class="abs x h4 split" style="top:8.4cqw;left:4cqw" data-r>Two taps to<br>the start line.</h2>
+    <ul class="abs pdp-notes mono" data-r="up">
+      <li><b>01</b>Product on a graphite stage — never on pure white</li>
+      <li><b>02</b>One Volt action per screen: “Add to bag”</li>
+      <li><b>03</b>The delivery promise sits under the CTA</li>
+      <li><b>04</b>Ember appears only on price drops</li>
+      <li><b>05</b>Cart opens as a drawer — the shopper never leaves the page</li>
+    </ul>
+    <div class="browser pdp" data-r="up">
+      <div class="tb"><i></i><i></i><i></i><span class="url">kairox.store/run/kx-01-velocity</span></div>
+      <div class="pdp-vp">
+        <nav class="wn"><svg class="logo" viewBox="0 0 782 100" style="--mk:var(--vo)"><use href="#lk"/></svg><span>Run</span><span>Football</span><span>Basketball</span><span>Training</span><span>Swim</span><span class="ws-r mono">Search · Bag (2)</span></nav>
+        <div class="pdp-body">
+          <div class="pdp-thumbs"><i class="on"><img src="assets/img/m01-shoe.jpg" alt=""></i><i><img src="assets/img/m06-packaging.jpg" alt=""></i><i><img src="assets/img/m20-runner.jpg" alt=""></i><i><img src="assets/img/m02-sprinter.jpg" alt=""></i></div>
+          <div class="pdp-main"><img src="assets/img/m01-shoe.jpg" alt=""><span class="pdp-new mono">New season</span></div>
+          <div class="pdp-info">
+            <span class="mono pdp-crumb">Run / Road / Men</span>
+            <b class="x pdp-t">KX—01<br>Velocity</b>
+            <span class="mono pdp-r"><i class="vo">★★★★★</i> 4.8 · 1,284 reviews</span>
+            <div class="pdp-price"><b class="xr">₹12,999</b><s class="mono">₹14,999</s><span class="mono">−13%</span></div>
+            <span class="mono pdp-lab">Colour — Obsidian / Volt</span>
+            <div class="pdp-col"><i class="on" style="background:#0B0C0F"></i><i style="background:#F1EFEA"></i><i style="background:#8A8D93"></i></div>
+            <span class="mono pdp-lab">Size — UK</span>
+            <div class="pdp-sz mono"><i>6</i><i>7</i><i>8</i><i class="on">9</i><i>10</i><i class="na">11</i><i>12</i></div>
+            <span class="btn pdp-add">Add to bag →</span>
+            <span class="mono pdp-del">Free delivery tomorrow · or collect in 2 h</span>
+          </div>
+        </div>
+      </div>
+      <aside class="cart">
+        <div class="cart-h"><b class="xr">Your bag (2)</b><span class="mono">Close ✕</span></div>
+        <div class="cart-i"><img src="assets/img/m01-shoe.jpg" alt=""><div><b>KX—01 Velocity</b><span class="mono">UK 9 · Obsidian</span><span class="mono vo">₹12,999</span></div></div>
+        <div class="cart-i"><img src="assets/img/m16-socks.jpg" alt=""><div><b>Crew Sock 3-pack</b><span class="mono">M · Black</span><span class="mono vo">₹1,299</span></div></div>
+        <div class="cart-sum mono"><span>Subtotal</span><span>₹14,298</span></div>
+        <div class="cart-sum mono"><span>Delivery</span><span class="vo">Free</span></div>
+        <div class="cart-bar"><i></i><span class="mono">You’ve unlocked free 24 h delivery</span></div>
+        <span class="btn cart-go">Checkout →</span>
+        <span class="mono cart-pay">UPI · Cards · Pay later · Store pickup</span>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- 61 RESPONSIVE ======================================= -->
+<section class="pg p-resp" data-sec="Digital">
+  <div class="app-bg"></div>
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>48</b> — Responsive system</div>
+    <h2 class="abs x h4 split" style="top:8.4cqw;left:4cqw" data-r>One store.<br>Every screen.</h2>
+    <div class="abs rs-bp mono" data-r="up"><span><b>1440</b>Desktop · 12 col</span><span><b>1024</b>Tablet · 8 col</span><span><b>390</b>Mobile · 4 col</span></div>
+    <div class="rs-lap" data-r="up">
+      <div class="rs-scr">
+        <nav class="wn"><svg class="logo" viewBox="0 0 782 100" style="--mk:var(--vo)"><use href="#lk"/></svg><span>Run</span><span>Football</span><span>Training</span><span>Swim</span><span>Stores</span><span class="ws-r mono">Bag (0)</span></nav>
+        <div class="rs-hero"><img src="assets/img/m21-football.jpg" alt=""><div><span class="mono vo">Matchday edit</span><b class="x">Final<br>whistle.</b><span class="btn">Shop football →</span></div></div>
+        <div class="rs-row"><img src="assets/img/m07-balls.jpg" alt=""><img src="assets/img/m08-jersey.jpg" alt=""><img src="assets/img/m01-shoe.jpg" alt=""><img src="assets/img/m09-accessories.jpg" alt=""></div>
+      </div>
+      <div class="rs-base"></div>
+    </div>
+    <div class="rs-tab" data-r="up">
+      <div class="rs-tscr">
+        <div class="rs-tn"><svg class="logo" viewBox="0 0 782 100" style="--mk:var(--vo)"><use href="#lk"/></svg><span class="mono">☰</span></div>
+        <div class="rs-thero"><img src="assets/img/m19-basketball.jpg" alt=""><b class="x">Court<br>is open.</b></div>
+        <div class="rs-tg"><img src="assets/img/m19-basketball.jpg" alt=""><img src="assets/img/m15-hoodie.jpg" alt=""><img src="assets/img/m16-socks.jpg" alt=""></div>
+        <div class="rs-tband x">Free 24 h delivery · Free returns in any store</div>
+      </div>
+    </div>
+    <div class="phone rs-ph" data-r="up"><div class="isl"></div><div class="scr rs-pscr">
+      <div class="rs-tn"><svg class="logo" viewBox="0 0 782 100" style="--mk:var(--vo)"><use href="#lk"/></svg></div>
+      <div class="rs-phero"><img src="assets/img/m20-runner.jpg" alt=""><b class="x">Run<br>season</b></div>
+      <div class="ah-chips mono"><span class="on">All</span><span>Road</span><span>Trail</span><span>Track</span></div>
+      <div class="rs-pg"><img src="assets/img/m01-shoe.jpg" alt=""><img src="assets/img/m27-tracksuit.jpg" alt=""></div>
+      <span class="btn rs-pb">Shop run →</span>
+    </div></div>
+  </div>
+</section>
+
+<!-- 62 MOBILE APP ======================================= -->
+<section class="pg p-app" data-sec="Digital">
+  <div class="app-bg"></div>
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>49</b> — Mobile app</div>
+    <h2 class="abs x h4 split" style="top:8.4cqw;left:4cqw" data-r>Your store,<br>in your pocket.</h2>
+    <div class="phone ap1" data-r="up" data-tilt><div class="isl"></div><div class="scr app-home">
+      <div class="ah-top"><svg class="logo" viewBox="0 0 782 100" style="--mk:var(--vo)"><use href="#lk"/></svg></div>
+      <div class="ah-hero"><img src="assets/img/m20-runner.jpg" alt=""><b class="x">Run<br>season</b></div>
+      <div class="ah-chips mono"><span class="on">All</span><span>Run</span><span>Ball</span><span>Gym</span></div>
+      <div class="ah-grid"><div><img src="assets/img/m01-shoe.jpg" alt=""><b>KX—01</b><span class="mono">₹12,999</span></div><div><img src="assets/img/m15-hoodie.jpg" alt=""><b>Hoodie</b><span class="mono">₹3,499</span></div></div>
+      <div class="ah-tab"><i class="on"></i><i></i><i></i><i></i></div>
+    </div></div>
+    <div class="phone ap2" data-r="up" data-tilt><div class="isl"></div><div class="scr app-pdp">
+      <div class="pd-img"><img src="assets/img/m01-shoe.jpg" alt=""></div>
+      <div class="pd-b"><span class="mono">Running · Road</span><b class="x">KX—01 Velocity</b><span class="mono pd-p">₹12,999</span>
+        <div class="pd-sz mono"><i>40</i><i>41</i><i class="on">42</i><i>43</i><i>44</i></div>
+        <span class="btn pd-btn">Add to bag →</span><span class="mono pd-d">Arrives tomorrow · or collect in 2 h</span></div>
+    </div></div>
+    <div class="phone ap3" data-r="up" data-tilt><div class="isl"></div><div class="scr app-track">
+      <span class="mono">Order #KX20614</span><b class="x">On its way</b>
+      <div class="tr-ring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" stroke="#2A2C31" stroke-width="6" fill="none"/><circle class="tr-p" cx="50" cy="50" r="42" stroke="#C8FF2E" stroke-width="6" fill="none" stroke-dasharray="264" stroke-dashoffset="66" stroke-linecap="round" transform="rotate(-90 50 50)"/></svg><b class="x">2h<br><span class="mono">to door</span></b></div>
+      <ul class="tr-st mono"><li class="d">Packed — Kochi hub</li><li class="d">Out for delivery</li><li>At your door</li></ul>
+    </div></div>
+  </div>
+</section>
+
+<!-- 63 APP SCREENS ====================================== -->
+<section class="pg p-apps" data-sec="Digital">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>50</b> — App journey &amp; icon</div>
+    <h2 class="abs x h4 split" style="top:8.4cqw;left:4cqw" data-r>From first tap<br>to finish line.</h2>
+    <div class="abs ax-icon" data-r="scale">
+      <div class="ico-app"><svg viewBox="0 0 122 100"><use href="#mk"/></svg></div>
+      <span class="mono">App icon · 1024 px<br>Volt mark on Obsidian</span>
+      <div class="ico-row"><i class="a"><svg viewBox="0 0 122 100"><use href="#mk"/></svg></i><i class="b"><svg viewBox="0 0 122 100"><use href="#mk"/></svg></i><i class="c"><svg viewBox="0 0 122 100"><use href="#mk"/></svg></i></div>
+      <span class="mono st">Home screen · dark · tinted</span>
+    </div>
+    <div class="abs ax-row">
+      <div class="ax"><div class="phone" data-r="up"><div class="isl"></div><div class="scr ax-splash">
+        <svg class="ax-mk" viewBox="0 0 122 100"><use href="#mk"/></svg>
+        <b class="x">Own the<br>moment.</b>
+        <span class="mono">Gear, coaching &amp; stores<br>in one app</span>
+        <span class="btn ax-b">Get started</span><span class="mono ax-s">I already have an account</span>
+      </div></div><span class="mono ax-c">01 Onboarding</span></div>
+      <div class="ax"><div class="phone" data-r="up"><div class="isl"></div><div class="scr ax-pick">
+        <span class="mono">Step 2 of 3</span><b class="x">Pick your<br>sports</b>
+        <div class="ax-chips mono"><i class="on">Running</i><i>Football</i><i class="on">Gym</i><i>Swim</i><i>Tennis</i><i class="on">Cycling</i><i>Yoga</i><i>Cricket</i><i>Boxing</i></div>
+        <span class="mono ax-q">Your level</span>
+        <div class="ax-seg mono"><i>Starter</i><i class="on">Regular</i><i>Pro</i></div>
+        <span class="mono ax-q">Weekly goal — <b class="vo">4 sessions</b></span>
+        <div class="ax-rng"><i></i><b></b></div>
+        <span class="btn ax-b">Continue →</span>
+      </div></div><span class="mono ax-c">02 Personalise</span></div>
+      <div class="ax"><div class="phone" data-r="up"><div class="isl"></div><div class="scr ax-club">
+        <span class="mono">KAIROX Club</span>
+        <div class="ax-card"><svg viewBox="0 0 782 100" class="logo" style="color:var(--ob)"><use href="#lk"/></svg><b class="x">Pro</b><span class="mono">Ananya R. · 2026</span><i class="mono">KX 0042 7781</i></div>
+        <div class="ax-pts"><b class="xr counter" data-to="2480">0</b><span class="mono">points · 520 to Elite</span><div class="ax-bar"><i></i></div></div>
+        <ul class="ax-list mono"><li>Free 24 h delivery<b>✓</b></li><li>Early access to drops<b>✓</b></li><li>Birthday reward<b>Mar 12</b></li></ul>
+      </div></div><span class="mono ax-c">03 Membership</span></div>
+      <div class="ax"><div class="phone" data-r="up"><div class="isl"></div><div class="scr ax-run">
+        <svg class="ax-map" viewBox="0 0 100 120"><path d="M14 104C22 86 10 70 26 60S58 64 62 46 48 22 70 16 88 30 86 12"/><circle cx="86" cy="12" r="3"/></svg>
+        <div class="ax-stat"><span class="mono">Morning run</span><b class="x">7.42<small> km</small></b>
+          <div class="ax-g mono"><span><b>5:04</b>/km</span><span><b>37:41</b>time</span><span><b>162</b>bpm</span></div></div>
+        <span class="btn ax-b">Share to story</span>
+      </div></div><span class="mono ax-c">04 Activity</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 64 UI KIT =========================================== -->
+<section class="pg p-ui lt" data-sec="Digital">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>51</b> — UI kit</div>
+    <h2 class="abs x h4 split" style="top:8.4cqw;left:4cqw" data-r>Built from<br>the same parts.</h2>
+    <p class="abs p" style="left:4cqw;top:16cqw;max-width:20cqw" data-r="up">Every component inherits the 12° lean, the 4 px radius family and a single Volt accent. Components are documented in Figma and shipped as code tokens.</p>
+    <div class="abs ui-tok mono" data-r="up"><span><i style="background:#C8FF2E"></i>--kx-volt</span><span><i style="background:#0B0C0F"></i>--kx-obsidian</span><span><i style="background:#2A2C31"></i>--kx-graphite</span><span><i style="background:#FF5A1F"></i>--kx-ember</span><span><i style="border:1px solid #8A8D93"></i>radius 4 · 8 · 999</span></div>
+    <div class="abs ui-grid">
+      <div class="ui-c" data-r="up"><span class="mono ui-l">Buttons</span>
+        <div class="ui-btns"><span class="btn">Add to bag →</span><span class="btn ui-dk">Shop now</span><span class="btn ui-ol">Find a store</span><span class="btn ui-dis">Sold out</span></div>
+        <div class="ui-ico"><i class="v">→</i><i>♡</i><i>+</i><i class="o">⌕</i><span class="mono">Icon buttons · 40 px</span></div></div>
+      <div class="ui-c" data-r="up"><span class="mono ui-l">Inputs</span>
+        <div class="ui-in"><label class="mono">Email</label><div class="fld">ananya@mail.com</div><label class="mono">Pincode</label><div class="fld f">682 0<i></i></div><label class="mono">Card</label><div class="fld e">4111 11 <span class="mono">Check number</span></div><label class="mono">Size</label><div class="fld sel">UK 9 <span>▾</span></div></div></div>
+      <div class="ui-c dk" data-r="up"><span class="mono ui-l">Product card</span>
+        <div class="ui-pc"><div class="im"><img src="assets/img/m15-hoodie.jpg" alt=""><span class="mono">New</span><i>♡</i></div><b>Tech Hoodie</b><span class="mono">Training · 3 colours</span><span class="mono vo">₹3,499</span></div></div>
+      <div class="ui-c" data-r="up"><span class="mono ui-l">Selection</span>
+        <div class="ui-sel"><div class="tg on"><i></i></div><span class="mono">Notify me</span><div class="tg"><i></i></div><span class="mono">Gift wrap</span>
+          <div class="ck on">✓</div><span class="mono">Save card</span><div class="ck"></div><span class="mono">Newsletter</span></div>
+        <div class="ui-chips mono"><i class="on">Running</i><i>Gym</i><i>Swim</i><i class="x0">Size 11</i></div>
+        <div class="ui-sl"><span class="mono">Price ₹2k — ₹14k</span><div><i></i><b></b><b class="r"></b></div></div></div>
+      <div class="ui-c" data-r="up"><span class="mono ui-l">Badges &amp; feedback</span>
+        <div class="ui-bdg mono"><i class="n">New</i><i class="s">−30%</i><i class="l">Low stock</i><i class="d">Delivered</i></div>
+        <div class="ui-toast"><svg viewBox="0 0 122 100"><use href="#mk"/></svg><span class="mono">Added to bag · KX—01, UK 9</span><b class="mono">View</b></div>
+        <div class="ui-load"><i></i><span class="mono">Loading · 64%</span></div></div>
+      <div class="ui-c" data-r="up"><span class="mono ui-l">Navigation</span>
+        <div class="ui-tabs mono"><i class="on">Home</i><i>Shop</i><i>Club</i><i>Bag</i></div>
+        <div class="ui-pg mono"><i>‹</i><i class="on">1</i><i>2</i><i>3</i><i>…</i><i>12</i><i>›</i></div>
+        <div class="ui-rate"><span class="on">★★★★</span><span>★</span><b class="mono">4.2 · 318</b></div>
+        <div class="ui-step mono"><i class="d">Bag</i><i class="on">Delivery</i><i>Pay</i></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 65 EMAIL ============================================ -->
+<section class="pg p-mail" data-sec="Digital">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>52</b> — Email &amp; CRM</div>
+    <h2 class="abs x h4 split" style="top:8.4cqw;left:4cqw" data-r>Inbox,<br>on pace.</h2>
+    <div class="abs ml-rules" data-r="up">
+      <div><span class="mono">Subject lines</span><p class="xr">Your long run starts Sunday</p><p class="xr">KX—01 is back in UK 9</p><p class="xr">Members: 48 h early access</p></div>
+      <div class="mono ml-spec"><span>Width 600 px · Dark-mode safe</span><span>One hero · One CTA · Max 4 products</span><span>Sender — KAIROX · hello@kairox.store</span></div>
+    </div>
+    <div class="phone ml-ph" data-r="up"><div class="isl"></div><div class="scr ml-inbox">
+      <b class="xr">Inbox</b>
+      <div class="ml-it on"><i><svg viewBox="0 0 122 100"><use href="#mk"/></svg></i><div><b>KAIROX</b><span>Your long run starts Sunday</span><em>Plan, kit and a 5K route near you…</em></div><s class="mono">7:02</s></div>
+      <div class="ml-it"><i class="g">R</i><div><b>Run Club Kochi</b><span>Saturday 6am — Marine Drive</span><em>Meet at the flagship…</em></div><s class="mono">Mon</s></div>
+      <div class="ml-it on"><i><svg viewBox="0 0 122 100"><use href="#mk"/></svg></i><div><b>KAIROX</b><span>Order #KX20614 is on its way</span><em>Arrives today before 6 pm…</em></div><s class="mono">Sun</s></div>
+      <div class="ml-it"><i class="g">B</i><div><b>Bank alerts</b><span>Statement ready</span><em>Your monthly statement…</em></div><s class="mono">Sat</s></div>
+      <div class="ml-it on"><i><svg viewBox="0 0 122 100"><use href="#mk"/></svg></i><div><b>KAIROX Club</b><span>Members: 48 h early access</span><em>Drop 03 opens for you first…</em></div><s class="mono">Fri</s></div>
+      <div class="ml-it"><i class="g">C</i><div><b>Coach Meera</b><span>Week 12 plan attached</span><em>Two tempo runs and one long…</em></div><s class="mono">Thu</s></div>
+    </div></div>
+    <div class="browser ml-mail" data-r="up">
+      <div class="tb"><i></i><i></i><i></i><span class="url">Mail · KAIROX — Your long run starts Sunday</span></div>
+      <div class="ml-vp"><div class="ml-pg">
+        <div class="ml-top"><svg class="logo" viewBox="0 0 782 100" style="--mk:var(--vo)"><use href="#lk"/></svg><span class="mono">Run · Week 12</span></div>
+        <div class="ml-hero"><img src="assets/img/m20-runner.jpg" alt=""><b class="x">Your long<br>run starts<br>Sunday.</b></div>
+        <p class="ml-p">We mapped a 12 km loop from your nearest store, picked the kit, and set the pace. All you do is show up.</p>
+        <span class="btn ml-cta">Get the plan →</span>
+        <div class="ml-prods"><div><img src="assets/img/m01-shoe.jpg" alt=""><b>KX—01</b><span class="mono">₹12,999</span></div><div><img src="assets/img/m16-socks.jpg" alt=""><b>Crew socks</b><span class="mono">₹1,299</span></div><div><img src="assets/img/m09-accessories.jpg" alt=""><b>Run bottle</b><span class="mono">₹1,499</span></div></div>
+        <div class="ml-foot mono"><svg viewBox="0 0 122 100"><use href="#mk"/></svg><span>38 stores · 24 h delivery · Free returns in any store</span><span>Unsubscribe · Preferences</span></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 66 DIVIDER — SOCIAL ================================= -->
+<section class="pg div" data-sec="Social">
+  <div class="bgnum">09</div>
+  <div class="sub mono" data-r="fade"><span>Chapter 09</span><span>Frames 66—73</span></div>
+  <div class="t"><h2 class="h1 x split" data-r>Social</h2></div>
+  <div class="bar" data-r="bar"></div>
+</section>
+
+<!-- 67 SOCIAL IDENTITY ================================== -->
+<section class="pg p-prof" data-sec="Social">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>53</b> — Social identity system</div>
+    <h2 class="abs x h4 split" style="top:8.4cqw;left:4cqw" data-r>One face,<br>every feed.</h2>
+    <p class="abs p" style="left:4cqw;top:16.4cqw;max-width:21cqw" data-r="up">The Volt kick mark on Obsidian is our only avatar. The handle never changes — <strong>@kairox.store</strong> — so every search lands on us.</p>
+    <div class="abs pf-safe" data-r="scale">
+      <div class="pf-av big"><svg viewBox="0 0 122 100"><use href="#mk"/></svg><i class="ring"></i><i class="ring r2"></i></div>
+      <span class="mono">Safe zone — the mark fills 56 % of the circle<br>Minimum 110 px · master file 1080 × 1080</span>
+    </div>
+    <div class="abs pf-cards">
+      <div class="pf" data-r="up"><div class="pf-av"><svg viewBox="0 0 122 100"><use href="#mk"/></svg></div><b class="xr">Instagram</b><span class="mono">@kairox.store</span><i class="mono">320 px · circle</i></div>
+      <div class="pf" data-r="up"><div class="pf-av"><svg viewBox="0 0 122 100"><use href="#mk"/></svg></div><b class="xr">YouTube</b><span class="mono">@kairox</span><i class="mono">800 px · circle</i></div>
+      <div class="pf" data-r="up"><div class="pf-av"><svg viewBox="0 0 122 100"><use href="#mk"/></svg></div><b class="xr">TikTok</b><span class="mono">@kairox.store</span><i class="mono">200 px · circle</i></div>
+      <div class="pf" data-r="up"><div class="pf-av sq"><svg viewBox="0 0 122 100"><use href="#mk"/></svg></div><b class="xr">LinkedIn</b><span class="mono">KAIROX</span><i class="mono">400 px · square</i></div>
+      <div class="pf" data-r="up"><div class="pf-av"><svg viewBox="0 0 122 100"><use href="#mk"/></svg></div><b class="xr">X</b><span class="mono">@kairox</span><i class="mono">400 px · circle</i></div>
+      <div class="pf" data-r="up"><div class="pf-av v"><svg viewBox="0 0 122 100"><use href="#mk"/></svg></div><b class="xr">WhatsApp</b><span class="mono">KAIROX Stores</span><i class="mono">640 px · Volt variant</i></div>
+    </div>
+    <div class="abs pf-hl" data-r="up">
+      <span class="mono pf-t">Story highlight covers</span>
+      <div class="hl-row">
+        <div><i class="v"><svg viewBox="0 0 24 24"><g transform="matrix(1 0 -0.2126 1 2.55 0)"><path d="M12 3l2.6 5.6 6 .6-4.5 4 1.3 6L12 16.2 6.6 19.2l1.3-6-4.5-4 6-.6z"/></g></svg></i><span class="mono">New</span></div>
+        <div><i><svg viewBox="0 0 24 24"><g transform="matrix(1 0 -0.2126 1 2.55 0)"><path d="M4 17h7l3-3 4 1 2 4H4z"/><path d="M9 14l2-6 4 2"/><circle cx="15" cy="5" r="1.6"/></g></svg></i><span class="mono">Run</span></div>
+        <div><i><svg viewBox="0 0 24 24"><g transform="matrix(1 0 -0.2126 1 2.55 0)"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 5h-5L8 10z"/></g></svg></i><span class="mono">Football</span></div>
+        <div><i><svg viewBox="0 0 24 24"><g transform="matrix(1 0 -0.2126 1 2.55 0)"><path d="M2 12h20M5 7v10M8 5v14M16 5v14M19 7v10"/></g></svg></i><span class="mono">Gym</span></div>
+        <div><i><svg viewBox="0 0 24 24"><g transform="matrix(1 0 -0.2126 1 2.55 0)"><path d="M2 18c2 0 2-1.5 4-1.5S8 18 10 18s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/><path d="M6 13l5-4 3 3 4-2"/><circle cx="17" cy="6" r="1.6"/></g></svg></i><span class="mono">Swim</span></div>
+        <div><i><svg viewBox="0 0 24 24"><g transform="matrix(1 0 -0.2126 1 2.55 0)"><path d="M3 9l2-5h14l2 5M4 9v11h16V9M3 9h18"/><path d="M9 20v-6h6v6"/></g></svg></i><span class="mono">Stores</span></div>
+        <div><i class="v"><svg viewBox="0 0 24 24"><g transform="matrix(1 0 -0.2126 1 2.55 0)"><path d="M7 3h10v6a5 5 0 0 1-10 0z"/><path d="M12 14v4M8 21h8l-1-3H9z"/></g></svg></i><span class="mono">Club</span></div>
+        <div><i><svg viewBox="0 0 24 24"><g transform="matrix(1 0 -0.2126 1 2.55 0)"><path d="M4 8h16l-1.5 13h-13z"/><path d="M8 8a4 4 0 0 1 8 0"/></g></svg></i><span class="mono">Drops</span></div>
+      </div>
+    </div>
+    <div class="abs pf-bio" data-r="up">
+      <span class="mono pf-t">Bio template</span>
+      <div class="bio"><b>KAIROX</b><span>Sports e-commerce &amp; stores</span><span>Own the moment. 38 stores · 24 h delivery</span><span>Every sport. Every level.</span><a class="mono">kairox.store/links</a></div>
+      <div class="bio-rule mono"><span><b>3</b> lines max</span><span><b>1</b> link</span><span><b>0</b> hashtags in bio</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 68 INSTAGRAM ======================================== -->
+<section class="pg p-ig" data-sec="Social">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>54</b> — Instagram</div>
+    <h2 class="abs x h4 split" style="top:8.4cqw;left:4cqw" data-r>A feed that<br>keeps pace.</h2>
+    <p class="abs p" style="left:4cqw;bottom:6cqw;max-width:22cqw" data-r="up">Grid rhythm: <strong>photo · type · product</strong>. Every third tile is a Volt or typographic post so the profile reads as KAIROX at a glance.</p>
+    <div class="phone ig-ph" data-r="up" data-tilt><div class="isl"></div><div class="scr ig">
+      <div class="ig-h"><div class="ig-av"><svg viewBox="0 0 122 100"><use href="#mk"/></svg></div><div class="ig-n"><b>kairox.store</b><span>Sports e-commerce &amp; stores<br>Own the moment. 38 stores · 24h delivery</span></div></div>
+      <div class="ig-stats"><span><b>412</b> posts</span><span><b>286K</b> followers</span><span><b>91</b> following</span></div>
+      <div class="ig-hl"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="ig-grid">
+        <div><img src="assets/img/m02-sprinter.jpg" alt=""></div><div class="t v x">New<br>season</div><div><img src="assets/img/m01-shoe.jpg" alt=""></div>
+        <div><img src="assets/img/m19-basketball.jpg" alt=""></div><div><img src="assets/img/m07-balls.jpg" alt=""></div><div class="t x">Own<br>the<br>moment</div>
+        <div class="t v x">-30%</div><div><img src="assets/img/m21-football.jpg" alt=""></div><div><img src="assets/img/m15-hoodie.jpg" alt=""></div>
+        <div><img src="assets/img/m04-store-ext.jpg" alt=""></div><div><img src="assets/img/m20-runner.jpg" alt=""></div><div class="t x"><svg viewBox="0 0 122 100" style="width:40%;color:var(--vo)"><use href="#mk"/></svg></div>
+      </div>
+    </div></div>
+    <div class="abs ig-posts">
+      <div class="igp" data-r="up"><img src="assets/img/m19-basketball.jpg" alt=""><b class="x">Court<br>is open.</b><svg class="logo" viewBox="0 0 782 100" style="--mk:var(--vo)"><use href="#lk"/></svg></div>
+      <div class="igp v" data-r="up"><span class="mono">Drop 02 · 19.12</span><b class="x">KX—01<br>Velocity</b><img src="assets/img/m01-shoe.jpg" alt=""></div>
+    </div>
+  </div>
+</section>
+
+<!-- 69 INSTAGRAM TEMPLATES ============================== -->
+<section class="pg p-igt" data-sec="Social">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>55</b> — Post templates</div>
+    <h2 class="abs x h4 split" style="top:8.4cqw;left:4cqw" data-r>Four templates.<br>Endless posts.</h2>
+    <div class="abs igt-rules mono" data-r="fade"><span><b>01</b>Logo bottom-right, always</span><span><b>02</b>Seven words or fewer</span><span><b>03</b>One Volt element per post</span><span><b>04</b>Format 1080 × 1350</span></div>
+    <div class="abs igt-row">
+      <figure class="igt" data-r="up"><div class="sq t-drop">
+        <span class="mono">Drop 03 · 19.12 · 10:00</span><img src="assets/img/m01-shoe.jpg" alt=""><b class="x">KX—01<br>Velocity</b>
+        <svg class="logo" viewBox="0 0 782 100" style="color:var(--ob)"><use href="#lk"/></svg></div>
+        <figcaption class="mono">01 · Product drop</figcaption></figure>
+      <figure class="igt" data-r="up"><div class="sq t-quote">
+        <img src="assets/img/m47-athlete-f.jpg" alt=""><b class="x">“I don’t wait<br>for the moment.<br><span class="vo">I make it.”</span></b><span class="mono">Ananya Rao · 400 m · Team KAIROX</span>
+        <svg class="logo" viewBox="0 0 782 100" style="--mk:var(--vo)"><use href="#lk"/></svg></div>
+        <figcaption class="mono">02 · Athlete voice</figcaption></figure>
+      <figure class="igt" data-r="up"><div class="sq t-sale">
+        <span class="mono">End of season · Members first</span><b class="x">−30<small>%</small></b><span class="mono">400+ styles · online &amp; in store</span><i class="mono">Ends Sunday</i>
+        <svg class="logo" viewBox="0 0 782 100" style="--mk:var(--vo)"><use href="#lk"/></svg></div>
+        <figcaption class="mono">03 · Sale — Ember on price only</figcaption></figure>
+      <figure class="igt" data-r="up"><div class="sq t-car">
+        <div class="car-in"><div class="cs v"><span class="mono">Coach notes · 1/3</span><b class="x">5 drills<br>for faster<br>feet</b><em class="mono">Swipe →</em><svg class="logo" viewBox="0 0 782 100" style="color:var(--ob)"><use href="#lk"/></svg></div><div class="cs"><img src="assets/img/m02-sprinter.jpg" alt=""><span class="mono">2/3</span><b class="x">A-skips<br>× 3 sets</b><svg class="logo" viewBox="0 0 782 100" style="--mk:var(--vo)"><use href="#lk"/></svg></div><div class="cs"><img src="assets/img/m20-runner.jpg" alt=""><span class="mono">3/3</span><b class="x">Strides<br>× 6</b><svg class="logo" viewBox="0 0 782 100" style="--mk:var(--vo)"><use href="#lk"/></svg></div></div>
+        <div class="car-dots"><i class="on"></i><i></i><i></i></div></div>
+        <figcaption class="mono">04 · Carousel — auto-plays</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 70 STORIES & REELS ================================== -->
+<section class="pg p-stories" data-sec="Social">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>56</b> — Stories &amp; Reels</div>
+    <div class="abs story-row">
+      <div class="story" data-r="up"><img src="assets/img/m20-runner.jpg" alt=""><div class="sb"><i style="--p:1"></i><i style="--p:.4"></i><i></i></div><div class="s-t"><span class="mono">Run club · Sat 6am</span><b class="x">Join the<br>5K</b><span class="btn">RSVP</span></div></div>
+      <div class="story vb" data-r="up"><div class="sb"><i style="--p:1"></i><i style="--p:1"></i><i style="--p:.6"></i></div><div class="s-t c"><span class="mono">Flash sale</span><b class="x">-40%</b><span class="mono">Ends in <b class="cd-t">03:59:12</b></span><img class="s-shoe" src="assets/img/m01-shoe.jpg" alt=""></div></div>
+      <div class="story" data-r="up"><img src="assets/img/m21-football.jpg" alt=""><div class="sb"><i style="--p:1"></i><i style="--p:1"></i><i style="--p:1"></i></div><div class="s-t"><span class="mono">Reel · 0:15</span><b class="x">Final<br>whistle.</b></div><span class="play">▶</span></div>
+      <div class="story" data-r="up"><img src="assets/img/m05-store-int.jpg" alt=""><div class="sb"><i style="--p:.7"></i><i></i><i></i></div><div class="s-t"><span class="mono">Now open</span><b class="x">Kochi<br>flagship</b><span class="mono">Lulu Mall · Level 1</span></div></div>
+      <div class="story gb" data-r="up"><div class="sb"><i style="--p:1"></i><i style="--p:.2"></i></div><div class="s-t c"><span class="mono">Poll</span><b class="x">Run or<br>ride?</b><div class="poll mono"><span>Run 64%</span><span>Ride 36%</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 71 YOUTUBE ========================================== -->
+<section class="pg p-yt2" data-sec="Social">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>57</b> — Video channel &amp; thumbnails</div>
+    <h2 class="abs x h4 split" style="top:8.4cqw;left:4cqw" data-r>Watch it.<br>Then do it.</h2>
+    <ul class="abs pdp-notes mono" data-r="up">
+      <li><b>01</b>Three words maximum on a thumbnail</li>
+      <li><b>02</b>Face or product fills 60 % of the frame</li>
+      <li><b>03</b>Kick mark top-left, 64 px, never cropped</li>
+      <li><b>04</b>Series colour: Volt for training, Chalk for stories</li>
+    </ul>
+    <div class="browser yt-b" data-r="up">
+      <div class="tb"><i></i><i></i><i></i><span class="url">video channel · @kairox</span></div>
+      <div class="yt-vp">
+        <div class="yt-ban"><img src="assets/img/m13-stadium.jpg" alt=""><div><svg class="logo" viewBox="0 0 782 100" style="--mk:var(--vo)"><use href="#lk"/></svg><span class="mono">New films every Friday</span></div></div>
+        <div class="yt-ch"><div class="pf-av"><svg viewBox="0 0 122 100"><use href="#mk"/></svg></div><div><b class="xr">KAIROX</b><span class="mono">@kairox · 412K subscribers · 286 videos</span><span class="yt-d">Training, stories and gear from the KAIROX team.</span></div><span class="btn">Subscribe</span></div>
+        <div class="yt-tabs mono"><i class="on">Home</i><i>Videos</i><i>Shorts</i><i>Live</i><i>Playlists</i></div>
+        <div class="yt-grid">
+          <div class="th"><div class="tim"><img src="assets/img/m02-sprinter.jpg" alt=""><svg viewBox="0 0 122 100"><use href="#mk"/></svg><b class="x">Off the<br><span class="vo">blocks</span></b><i class="mono">12:04</i></div><span>How sprinters explode off the blocks</span><em class="mono">84K views · 3 days ago</em></div>
+          <div class="th"><div class="tim v"><img src="assets/img/m31-gym-training.jpg" alt=""><svg viewBox="0 0 122 100"><use href="#mk"/></svg><b class="x">30-min<br>HIIT</b><i class="mono">31:10</i></div><span>30-minute HIIT — no excuses edition</span><em class="mono">210K views · 1 week ago</em></div>
+          <div class="th"><div class="tim"><img src="assets/img/m33-swimmer.jpg" alt=""><svg viewBox="0 0 122 100"><use href="#mk"/></svg><b class="x">Swim<br><span class="vo">faster</span></b><i class="mono">9:32</i></div><span>Three fixes for a faster freestyle</span><em class="mono">56K views · 2 weeks ago</em></div>
+          <div class="th"><div class="tim"><img src="assets/img/m21-football.jpg" alt=""><svg viewBox="0 0 122 100"><use href="#mk"/></svg><b class="x">Final<br>whistle</b><i class="mono">4:48</i></div><span>Matchday: inside the academy final</span><em class="mono">132K views · 1 month ago</em></div>
+        </div>
+        <div class="yt-shl mono">Shorts</div>
+        <div class="yt-sh"><div class="sh"><img src="assets/img/m22-boxing.jpg" alt=""><b class="mono">1.2M</b></div><div class="sh"><img src="assets/img/m19-basketball.jpg" alt=""><b class="mono">860K</b></div><div class="sh"><img src="assets/img/m36-yoga.jpg" alt=""><b class="mono">412K</b></div><div class="sh"><img src="assets/img/m35-cycling.jpg" alt=""><b class="mono">298K</b></div><div class="sh"><img src="assets/img/m17-tennis.jpg" alt=""><b class="mono">240K</b></div><div class="sh"><img src="assets/img/m18-cricket.jpg" alt=""><b class="mono">1.9M</b></div><div class="sh"><img src="assets/img/m33-swimmer.jpg" alt=""><b class="mono">188K</b></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 72 LINKEDIN & X ===================================== -->
+<section class="pg p-lx" data-sec="Social">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>58</b> — Professional &amp; news channels</div>
+    <h2 class="abs x h4 split" style="top:8.4cqw;left:4cqw" data-r>Same voice,<br>new room.</h2>
+    <p class="abs p" style="left:4cqw;top:16.4cqw;max-width:20cqw" data-r="up">On professional networks we talk about people, stores and growth. On X we are first with drops, results and store news — short, factual, fast.</p>
+    <div class="abs lx-li" data-r="up">
+      <div class="li-cov"><svg class="li-mk" viewBox="0 0 122 100"><use href="#mk"/></svg><span class="mono">Now hiring · Store crews in 12 cities</span><b class="x">Build the<br>moment with us.</b></div>
+      <div class="li-head"><div class="pf-av sq"><svg viewBox="0 0 122 100"><use href="#mk"/></svg></div>
+        <div><b class="xr">KAIROX</b><span>Sports e-commerce &amp; retail · Kochi, India</span><span class="mono">12,400 followers · 1,200+ employees</span></div>
+        <span class="btn">+ Follow</span></div>
+      <div class="li-post"><div class="li-ph"><div class="pf-av sq s"><svg viewBox="0 0 122 100"><use href="#mk"/></svg></div><div><b>KAIROX</b><span class="mono">2 d · Edited</span></div></div>
+        <p>Store 38 is open. 2,400 m² in Bengaluru, a running track on the roof, and 64 new jobs in the city. Thank you to every crew member who built it.</p>
+        <img src="assets/img/m05-store-int.jpg" alt="">
+        <div class="li-act mono"><span>Like · 2,184</span><span>Comment · 96</span><span>Repost · 41</span></div></div>
+      <span class="mono cap">Company page · cover 1128 × 191</span>
+    </div>
+    <div class="abs lx-x" data-r="up">
+      <div class="x-hd"><img src="assets/img/m10-billboard.jpg" alt=""></div>
+      <div class="x-pr"><div class="pf-av"><svg viewBox="0 0 122 100"><use href="#mk"/></svg></div><span class="btn o">Follow</span></div>
+      <div class="x-id"><b class="xr">KAIROX <i class="vo">●</i></b><span class="mono">@kairox</span><p>Own the moment. Sports gear, stores &amp; stories. Every sport. Every level.</p><span class="mono">kairox.store · Joined 2026 · 98K followers</span></div>
+      <div class="x-post"><span class="mono">Pinned</span><p><b>KX—01 Velocity is live.</b> 7 colours, UK 6–13, free 24 h delivery. Run it.</p><img src="assets/img/m01-shoe.jpg" alt=""><div class="li-act mono"><span>1.2K replies</span><span>4.8K reposts</span><span>21K likes</span></div></div>
+      <span class="mono cap">Header 1500 × 500 · avatar 400 × 400</span>
+    </div>
+  </div>
+</section>
+
+<!-- 73 CHANNELS & ADS =================================== -->
+<section class="pg p-chan" data-sec="Social">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>59</b> — Channels &amp; display ads</div>
+    <div class="abs yt" data-r="up"><img src="assets/img/m13-stadium.jpg" alt=""><div class="yt-o"><svg class="logo" viewBox="0 0 782 100" style="--mk:var(--vo)"><use href="#lk"/></svg><b class="x">Own the moment</b></div><span class="mono cap">YouTube channel art · 2560 × 1440</span></div>
+    <div class="abs fb" data-r="up"><img src="assets/img/m04-store-ext.jpg" alt=""><div class="fb-o"><b class="x">Now open<br>in Kochi</b></div><span class="mono cap">Facebook cover · 1640 × 624</span></div>
+    <div class="abs ad1" data-r="up"><span class="mono">Sponsored</span><img src="assets/img/m01-shoe.jpg" alt=""><b class="x">Built for<br>race day.</b><span class="btn">Shop KX—01</span><span class="mono cap">300 × 600</span></div>
+    <div class="abs ad2" data-r="up"><svg class="logo" viewBox="0 0 122 100" style="color:var(--ob)"><use href="#mk"/></svg><b class="x">Free 24h delivery</b><span class="btn o2">Shop now</span><span class="mono cap">728 × 90</span></div>
+    <div class="abs ad3" data-r="up"><img src="assets/img/m22-boxing.jpg" alt=""><b class="x">Hit<br>harder.</b><span class="mono cap">300 × 250</span></div>
+  </div>
+</section>
+
+<!-- 74 DIVIDER — CAMPAIGN =============================== -->
+<section class="pg div" data-sec="Campaign">
+  <div class="bgnum">10</div>
+  <div class="sub mono" data-r="fade"><span>Chapter 10</span><span>Frames 74—83</span></div>
+  <div class="t"><h2 class="h1 x split" data-r>Campaign</h2></div>
+  <div class="bar" data-r="bar"></div>
+</section>
+
+<!-- 75 BILLBOARD ======================================== -->
+<section class="pg p-hero-img" data-sec="Campaign">
+  <div class="ph-img" style="inset:0"><img data-par src="assets/img/m10-billboard.jpg" alt=""></div>
+  <div class="in">
+    <div class="abs hi-cap" data-r="up"><div class="lab"><b>60</b> — Out of home</div><h2 class="x h3">Own the<br>city.</h2><span class="mono hi-spec">48-sheet billboard · night illuminated</span></div>
+  </div>
+</section>
+
+<!-- 76 POSTERS ========================================== -->
+<section class="pg p-posters" data-sec="Campaign">
+  <div class="ph-img" style="inset:0 50% 0 0"><img data-par src="assets/img/m11-busshelter.jpg" alt=""></div>
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;right:4cqw" data-r="fade"><b>61</b> — Poster series</div>
+    <div class="abs posters">
+      <div class="pos" data-r="up" data-tilt><img src="assets/img/m02-sprinter.jpg" alt=""><b class="x">Start<br>here.</b><svg class="logo" viewBox="0 0 782 100" style="--mk:var(--vo)"><use href="#lk"/></svg></div>
+      <div class="pos v" data-r="up" data-tilt><b class="x">Every<br>sport.<br>Every<br>level.</b><svg class="logo" viewBox="0 0 782 100" style="color:var(--ob)"><use href="#lk"/></svg></div>
+      <div class="pos" data-r="up" data-tilt><img src="assets/img/m19-basketball.jpg" alt=""><b class="x">Rise<br>above.</b><svg class="logo" viewBox="0 0 782 100" style="--mk:var(--vo)"><use href="#lk"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<!-- 77 FLEET & EVENTS =================================== -->
+<section class="pg p-duo" data-sec="Campaign">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>62</b> — Fleet &amp; sponsorship</div>
+    <div class="abs duo">
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m12-van.jpg" alt=""><figcaption class="mono">24h delivery fleet</figcaption></figure>
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m13-stadium.jpg" alt=""><figcaption class="mono">Stadium LED</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 78 VEHICLES ========================================= -->
+<section class="pg p-duo wide" data-sec="Campaign">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>63</b> — Vehicle livery</div>
+    <div class="abs duo">
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m40-scooter.jpg" alt=""><figcaption class="mono">Last-mile e-scooter &amp; delivery box</figcaption></figure>
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m41-team-bus.jpg" alt=""><figcaption class="mono">Team bus · full wrap</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 79 EVENTS =========================================== -->
+<section class="pg p-duo" data-sec="Campaign">
+  <div class="in">
+    <div class="abs lab" style="top:6cqw;left:4cqw" data-r="fade"><b>64</b> — Event banners</div>
+    <div class="abs duo">
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m42-atrium-banner.jpg" alt=""><figcaption class="mono">Mall atrium drop banners</figcaption></figure>
+      <figure class="card" data-r="clip"><img data-par src="assets/img/m43-marathon-arch.jpg" alt=""><figcaption class="mono">City marathon finish arch</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 80 TRANSIT ========================================== -->
+<section class="pg p-hero-img" data-sec="Campaign">
+  <div class="ph-img" style="inset:0"><img data-par src="assets/img/m44-metro.jpg" alt=""></div>
+  <div class="in">
+    <div class="abs hi-cap" data-r="up"><div class="lab"><b>65</b> — Transit &amp; digital out of home</div><h2 class="x h3">Catch it<br>on the way.</h2><span class="mono hi-spec">Metro platform screens · 15 s loop, logo in the last 3 s</span></div>
+  </div>
+</section>
+
+<!-- 81 PRINT ============================================ -->
+<section class="pg p-hero-img" data-sec="Campaign">
+  <div class="ph-img" style="inset:0"><img data-par src="assets/img/m45-magazine.jpg" alt=""></div>
+  <div class="in">
+    <div class="abs hi-cap" data-r="up"><div class="lab"><b>66</b> — Print advertising</div><h2 class="x h3">Worth<br>a full page.</h2><span class="mono hi-spec">Double-page spread · image left, line and logo right</span></div>
+  </div>
+</section>
+
+<!-- 82 CAMPAIGN FILM ==================================== -->
+<section class="pg p-film p-reel" data-sec="Campaign">
+  <video class="full" data-src="assets/video/brand-reel.mp4" poster="assets/img/m10-billboard.jpg" muted loop playsinline preload="none"></video>
+  <div class="film-ov"></div>
+  <div class="in">
+    <div class="abs film-lab lab" data-r="fade"><b>●</b> 67 — Brand world reel</div>
+    <h2 class="abs film-t x split" data-r>One brand.<br><span class="vo">Every arena.</span></h2>
+  </div>
+</section>
+
+<!-- 83 THANK YOU ======================================== -->
+<section class="pg p-end" data-sec="End">
+  <div class="in">
+    <div class="abs end-mk"><svg class="logo" viewBox="0 0 122 100" style="color:var(--vo)"><use href="#mk"/></svg></div>
+    <h2 class="abs end-t x split" data-r>Thanks for<br>watching.</h2>
+    <div class="abs end-info mono" data-r="up">
+      <span>KAIROX Brand Guidelines<br>Edition 01 — 2026</span>
+      <span>Brand team<br>brand@kairox.store</span>
+      <span>Assets &amp; templates<br>kairox.store/brand</span>
+      <span>Concept presentation<br>Fictional brand · Demo</span>
+    </div>
+    <svg class="abs end-word logo" viewBox="0 0 642 100"><use href="#wm"/></svg>
+  </div>
+</section>
+
+</main>
+
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/main.js?v=8"></script>
+<script type="module" src="js/hero3d.js?v=8"></script>
+</body>
+</html>
