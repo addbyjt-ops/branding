@@ -97,6 +97,34 @@
     ScrollTrigger.create({ trigger: bx.closest('.pg'), start: 'top 55%', once: true, onEnter: () => tl.play() });
   }
 
+  /* ---------- the slogan lights up letter by letter ---------- */
+  const sl = $('.sgw svg');
+  if (sl && !reduce) {
+    const tl = gsap.timeline({ paused: true }), L = $$('.sl', sl);
+    tl.from($$('.sgl', sl), { opacity: 0, duration: 0.9, ease: 'power2.out' }, 0.1)
+      .from(L, { opacity: 0, duration: 0.3, stagger: 0.035, ease: 'none' }, 0.7)
+      .fromTo(L, { fill: '#F27A3D' }, { fill: '#FFFFFF', duration: 0.9, stagger: 0.035, ease: 'power2.in' }, 0.7)
+      .from($$('.sgd', sl), { opacity: 0, duration: 0.6, stagger: 0.05 }, 2);
+    ScrollTrigger.create({ trigger: sl.closest('.pg'), start: 'top 55%', once: true, onEnter: () => tl.play() });
+  }
+
+  /* ---------- social profiles: one look and one cover type for every card; the looks take turns until someone chooses ---------- */
+  const so = $('#f-social');
+  if (so) {
+    const LK = $$('[data-look]', so), CV = $$('[data-cover]', so), pics = $$('img[data-lk]', so);
+    let look = 'night', cover = '1', auto = !reduce, seen = false;
+    const show = () => {
+      pics.forEach(i => i.classList.toggle('on', i.dataset.lk === look && (i.dataset.sg || cover) === cover));
+      LK.forEach(b => { const on = b.dataset.look === look; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+      CV.forEach(b => { const on = b.dataset.cover === cover; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+    };
+    LK.forEach(b => b.addEventListener('click', () => { look = b.dataset.look; auto = false; show(); }));
+    CV.forEach(b => b.addEventListener('click', () => { cover = b.dataset.cover; auto = false; show(); }));
+    ScrollTrigger.create({ trigger: so, start: 'top 50%', end: 'bottom 50%', onToggle: s => { seen = s.isActive; } });
+    setInterval(() => { if (auto && seen && !document.hidden) { look = LK[(LK.findIndex(b => b.dataset.look === look) + 1) % LK.length].dataset.look; show(); } }, 3600);
+    show();
+  }
+
   /* ---------- colour codes copy on click ---------- */
   const toast = $('.toast'); let tt;
   const say = s => { toast.textContent = s; toast.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('on'), 1600); };
